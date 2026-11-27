@@ -3,6 +3,8 @@
 Análisis estadístico y pipeline reproducible en **Python** sobre los hábitos de consumo, factores de **retención (continuidad)** y causas de **abandono (churn)** en videojuegos, a partir de una **encuesta real de 558 jugadores** recolectada en Esperanza, Santa Fe y alrededores (ITEC El Molino, 2025).
 
 > **Foco del proyecto:** además del análisis exploratorio y las visualizaciones, este repositorio documenta un flujo real de **auditoría y depuración de datos (ETL)** que detecta y corrige errores estructurales de un dataset recolectado mediante Google Forms y consolidado en Excel.
+>
+> 📄 **Informe ejecutivo completo en PDF (reformado y verificado):** [docs/Informe_Analisis_Retencion_Videojuegos.pdf](docs/Informe_Analisis_Retencion_Videojuegos.pdf)
 
 ---
 
