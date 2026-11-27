@@ -69,7 +69,7 @@ def chart_plataformas_y_modo(df: pd.DataFrame) -> None:
 
     colors_plat = ["#2563eb", "#0ea5e9", "#10b981", "#94a3b8"][: len(plat_main)]
     bars = axes[0].bar(plat_main.index, plat_main.values, color=colors_plat, width=0.6)
-    axes[0].set_title("Plataforma principal de juego (n = 558)")
+    axes[0].set_title("Plataforma principal de juego (558 respuestas)")
     axes[0].set_ylabel("Cantidad de jugadores")
     axes[0].set_ylim(0, plat_main.max() * 1.18)
     for bar in bars:
@@ -90,7 +90,7 @@ def chart_plataformas_y_modo(df: pd.DataFrame) -> None:
     modo_counts = df["modo_juego"].value_counts()
     colors_modo = ["#4f46e5", "#f59e0b"]
     bars2 = axes[1].bar(modo_counts.index, modo_counts.values, color=colors_modo, width=0.5)
-    axes[1].set_title("Preferencia de modo de juego (datos normalizados)")
+    axes[1].set_title("Preferencia de modo de juego")
     axes[1].set_ylabel("Cantidad de jugadores")
     axes[1].set_ylim(0, modo_counts.max() * 1.18)
     for bar in bars2:
@@ -108,7 +108,7 @@ def chart_plataformas_y_modo(df: pd.DataFrame) -> None:
         )
 
     fig.suptitle(
-        "Perfil de Consumo: Plataformas y Modo de Juego",
+        "Hábitos de juego: plataformas y modo preferido",
         fontsize=15,
         fontweight="bold",
         y=1.02,
@@ -133,13 +133,13 @@ def chart_impacto_limpieza(report: dict[str, Any]) -> None:
 
     y = range(len(freq_order))
     height = 0.36
-    axes[0].barh([i + height / 2 for i in y], antes, height=height, label="Sin normalizar (solo mayúscula)", color="#cbd5e1")
-    axes[0].barh([i - height / 2 for i in y], despues, height=height, label="Normalizado (unificado)", color="#2563eb")
+    axes[0].barh([i + height / 2 for i in y], antes, height=height, label="Sin unificar mayúsculas", color="#cbd5e1")
+    axes[0].barh([i - height / 2 for i in y], despues, height=height, label="Datos unificados", color="#2563eb")
     axes[0].set_yticks(list(y))
     axes[0].set_yticklabels(freq_order)
     axes[0].invert_yaxis()
     axes[0].set_xlabel("Cantidad de respuestas")
-    axes[0].set_title("Impacto de normalizar casing en Frecuencia")
+    axes[0].set_title("Frecuencia de juego: antes y después de limpiar")
     axes[0].legend(loc="lower right", fontsize=8.5)
     axes[0].set_xlim(0, max(despues) * 1.18)
     for i, (a, d) in enumerate(zip(antes, despues)):
@@ -150,8 +150,8 @@ def chart_impacto_limpieza(report: dict[str, Any]) -> None:
     categorias = [
         "Continuidad\n(sin depurar)",
         "Continuidad\n(recuperado)",
-        "Abandono\n(contaminado)",
-        "Abandono\n(válido limpio)",
+        "Abandono\n(mezclado)",
+        "Abandono\n(depurado)",
     ]
     valores = [
         report["total_registros"] - report["registros_desplazados_recuperados"],
@@ -161,14 +161,14 @@ def chart_impacto_limpieza(report: dict[str, Any]) -> None:
     ]
     colores = ["#94a3b8", "#10b981", "#f87171", "#2563eb"]
     bars = axes[1].bar(categorias, valores, color=colores, width=0.58)
-    axes[1].set_title("Corrección del desfasaje de columnas (170 filas)")
+    axes[1].set_title("Corrección de las 170 filas con columnas corridas")
     axes[1].set_ylabel("Registros")
     axes[1].set_ylim(0, 640)
     for bar, val in zip(bars, valores):
         axes[1].text(
             bar.get_x() + bar.get_width() / 2,
             val + 10,
-            f"n = {val}",
+            f"{val}",
             ha="center",
             va="bottom",
             fontsize=9.5,
@@ -177,7 +177,7 @@ def chart_impacto_limpieza(report: dict[str, Any]) -> None:
         )
 
     fig.suptitle(
-        "Auditoría de Calidad de Datos: Antes vs. Después del Pipeline Python",
+        "Comparación de los datos antes y después de la depuración en Python",
         fontsize=14.5,
         fontweight="bold",
         y=1.02,
@@ -194,7 +194,7 @@ def chart_motivos_continuidad(df: pd.DataFrame) -> None:
     palette = sns.color_palette("Blues_r", n_colors=len(counts))
     bars = ax.barh(counts.index, counts.values, color=palette)
     ax.invert_yaxis()
-    ax.set_title(f"Principales factores que motivan a continuar jugando (n = {total} recuperados)")
+    ax.set_title(f"Principales motivos para seguir jugando ({total} respuestas)")
     ax.set_xlabel("Cantidad de jugadores")
     ax.set_xlim(0, counts.max() * 1.2)
 
@@ -223,7 +223,7 @@ def chart_motivos_abandono(df: pd.DataFrame) -> None:
     palette = sns.color_palette("Reds_r", n_colors=len(counts))
     bars = ax.barh(counts.index, counts.values, color=palette)
     ax.invert_yaxis()
-    ax.set_title(f"Principales factores de abandono / churn (n = {total} respuestas válidas)")
+    ax.set_title(f"Principales motivos para abandonar un juego ({total} respuestas válidas)")
     ax.set_xlabel("Cantidad de jugadores")
     ax.set_xlim(0, counts.max() * 1.2)
 
@@ -253,7 +253,7 @@ def chart_continuidad_por_plataforma(df: pd.DataFrame) -> None:
 
     fig, ax = plt.subplots(figsize=(11.5, 6))
     ct_pct.plot(kind="bar", ax=ax, color=["#2563eb", "#0ea5e9", "#10b981"], width=0.75)
-    ax.set_title("Factores de continuidad por plataforma (% dentro de cada plataforma)")
+    ax.set_title("Motivos para seguir jugando según plataforma (% dentro de cada grupo)")
     ax.set_xlabel("Motivo de continuidad")
     ax.set_ylabel("Porcentaje de jugadores (%)")
     ax.set_ylim(0, ct_pct.values.max() * 1.18)
@@ -286,7 +286,7 @@ def chart_abandono_por_edad(df: pd.DataFrame) -> None:
         cbar_kws={"label": "Cantidad de jugadores"},
         ax=ax,
     )
-    ax.set_title("Mapa de calor: Motivos de abandono según rango etario (n = 388)")
+    ax.set_title("Motivos de abandono según rango de edad (388 respuestas válidas)")
     ax.set_xlabel("Motivo de abandono")
     ax.set_ylabel("Rango de edad")
     plt.xticks(rotation=25, ha="right")

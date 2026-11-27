@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <title>Informe de Análisis de Retención y Abandono en Videojuegos — Exequiel Rios</title>
+  <title>Informe de Análisis de Videojuegos - Exequiel Rios</title>
   <style>
     @page {
       size: A4;
@@ -25,7 +25,6 @@
       print-color-adjust: exact;
     }
 
-    /* Portada / Encabezado Ejecutivo */
     .cover-banner {
       background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
       color: #ffffff;
@@ -37,7 +36,7 @@
     .cover-kicker {
       font-size: 8.5pt;
       text-transform: uppercase;
-      letter-spacing: 1.2px;
+      letter-spacing: 1px;
       color: #93c5fd;
       font-weight: 700;
       margin-bottom: 6px;
@@ -70,7 +69,6 @@
       color: #ffffff;
     }
 
-    /* KPI Cards */
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -233,121 +231,114 @@
 </head>
 <body>
 
-  <!-- PORTADA EJECUTIVA -->
   <div class="cover-banner">
-    <div class="cover-kicker">Informe Técnico · Python ETL &amp; Análisis Estadístico Descriptivo</div>
-    <div class="cover-title">Retención y Abandono (Churn) en Videojuegos</div>
+    <div class="cover-kicker">Informe Estadístico | Limpieza y análisis de datos con Python</div>
+    <div class="cover-title">Por qué seguimos jugando o abandonamos un videojuego</div>
     <div class="cover-sub">
-      Auditoría de calidad de datos, depuración automatizada en Python y análisis multivariable sobre una encuesta real de 558 jugadores en Esperanza, Santa Fe y alrededores.
+      Depuración de datos en Python y análisis de una encuesta real respondida por 558 personas en Esperanza, Santa Fe y alrededores.
     </div>
     <div class="cover-meta">
-      <span><strong>Autores del relevamiento:</strong> Exequiel Rios &amp; Germán Domingues</span>
+      <span><strong>Autores:</strong> Exequiel Rios y Germán Domingues</span>
       <span><strong>Institución:</strong> ITEC El Molino (Estadística, 2025)</span>
-      <span><strong>Stack técnico:</strong> Python · Pandas · Matplotlib · Seaborn · OpenPyXL · Unittest</span>
+      <span><strong>Herramientas:</strong> Python, Pandas, Matplotlib, Seaborn, OpenPyXL y Unittest</span>
     </div>
   </div>
 
-  <!-- KPIs -->
   <div class="kpi-grid">
     <div class="kpi-card">
       <div class="kpi-val">558</div>
-      <div class="kpi-label">Respuestas reales relevadas (100% anónimas)</div>
+      <div class="kpi-label">Respuestas reales recolectadas en la encuesta</div>
     </div>
     <div class="kpi-card amber">
       <div class="kpi-val">170</div>
-      <div class="kpi-label">Filas desplazadas detectadas y recuperadas por ETL</div>
+      <div class="kpi-label">Filas con columnas corridas recuperadas en Python</div>
     </div>
     <div class="kpi-card green">
       <div class="kpi-val">51,6%</div>
-      <div class="kpi-label">Retención impulsada por competitividad y amigos</div>
+      <div class="kpi-label">Sigue jugando por competitividad o por amigos</div>
     </div>
     <div class="kpi-card red">
       <div class="kpi-val">54,1%</div>
-      <div class="kpi-label">Abandono por juego repetitivo o fallas técnicas</div>
+      <div class="kpi-label">Abandona por juego repetitivo o fallas técnicas</div>
     </div>
   </div>
 
-  <!-- 1. INTRODUCCIÓN Y METODOLOGÍA -->
-  <h2>1. Introducción, Objetivos y Metodología</h2>
+  <h2>1. De qué trata el estudio y cómo se armó la muestra</h2>
   <p>
-    Los videojuegos constituyen hoy una de las principales prácticas culturales, sociales y recreativas en adolescentes y adultos jóvenes. Sin embargo, para desarrolladores, equipos de producto y educadores no alcanza con medir cuánto tiempo se juega: resulta clave comprender <strong>qué factores sostienen la permanencia (retención)</strong> y <strong>qué obstáculos precipitan el abandono (churn)</strong>.
+    La idea de este trabajo fue analizar los hábitos de videojuegos en jóvenes y adultos de Esperanza y la zona, poniendo el foco en dos preguntas concretas: qué hace que una persona siga jugando un título y qué la lleva a dejarlo.
   </p>
   <p>
-    El presente informe reformula y audita técnicamente el estudio descriptivo-exploratorio realizado en la cátedra de Estadística de la Tecnicatura Superior en Desarrollo de Software (<strong>ITEC El Molino</strong>, 2025), incorporando un <strong>pipeline reproducible en Python</strong> que depura la base de datos consolidada desde Google Forms hacia Excel, corrige errores estructurales de carga y genera visualizaciones verificadas automáticamente mediante pruebas unitarias.
+    El relevamiento se hizo en 2025 en la materia Estadística de la Tecnicatura Superior en Desarrollo de Software (ITEC El Molino) mediante un formulario digital de Google Forms compartido de forma voluntaria. A partir de la planilla exportada en Excel, pasé todo el análisis a scripts de Python para corregir problemas de carga, verificar cada conteo con pruebas unitarias y generar los gráficos de manera reproducible.
   </p>
   <ul>
-    <li><strong>Tipo de estudio y muestreo:</strong> descriptivo con enfoque exploratorio y muestreo no probabilístico por conveniencia a través de formulario digital distribuido en Esperanza, Santa Fe y localidades cercanas.</li>
-    <li><strong>Muestra analizada:</strong> <strong>558 registros válidos</strong> distribuidos en 6 rangos etarios —predominando los tramos de <strong>21–25 años (37,5%)</strong> y <strong>16–20 años (28,5%)</strong>, junto con 26–30 años (15,1%), más de 30 años (10,0%), 11–15 años (6,1%) y 10 años o menos (2,9%). Por género: Masculino (386; 69,2%), Femenino (134; 24,0%) y Prefiero no decirlo (38; 6,8%).</li>
-    <li><strong>Preguntas de investigación:</strong> (1) ¿Qué factores motivan a continuar jugando un videojuego? (2) ¿Qué causas explican el abandono? (3) ¿Cómo varían ambos fenómenos según género, edad y plataforma?</li>
+    <li><strong>Tipo de relevamiento:</strong> estudio descriptivo y exploratorio con muestreo no probabilístico por conveniencia.</li>
+    <li><strong>Quiénes respondieron:</strong> 558 personas en total. Los grupos con más participación fueron los de <strong>21 a 25 años (37,5%)</strong> y <strong>16 a 20 años (28,5%)</strong>, seguidos por 26 a 30 años (15,1%), más de 30 años (10,0%), 11 a 15 años (6,1%) y 10 años o menos (2,9%). En cuanto al género: Masculino (386; 69,2%), Femenino (134; 24,0%) y Prefiero no decirlo (38; 6,8%).</li>
+    <li><strong>Qué buscamos responder:</strong> cuáles son los motivos principales de continuidad y abandono, y si cambian según la edad, el género o la plataforma en la que juegan.</li>
   </ul>
 
-  <!-- 2. AUDITORÍA DE CALIDAD DE DATOS -->
-  <h2>2. Pipeline ETL en Python y Auditoría de Calidad de Datos</h2>
+  <h2>2. Limpieza de datos en Python</h2>
   <p>
-    Al procesar el archivo consolidado (<code>Encuestas_tp_2025.final.xlsx</code>, 558 filas × 10 columnas) mediante <code>src/clean_data.py</code>, se identificaron y resolvieron dos problemas típicos de datasets reales recolectados con formularios:
+    Antes de graficar, revisé las 558 filas y 10 columnas del archivo original (<code>Encuestas_tp_2025.final.xlsx</code>) con el script <code>src/clean_data.py</code>. Ahí saltaron dos errores reales propios de juntar respuestas de formularios:
   </p>
   <ul>
-    <li><strong>Inconsistencias de mayúsculas/minúsculas (90 registros):</strong> 45 registros en <em>frecuencia</em> (<code>diariamente</code> vs. <code>Diariamente</code>, etc.) y 45 en <em>modo de juego</em> (<code>multiplayer</code> / <code>singleplayer</code>) estaban fragmentados. Sin normalizar, <em>"Varias veces a la semana"</em> (152) parecía liderar; tras la limpieza, <strong>"Diariamente" pasa al 1.er lugar con 168 casos (30,1%)</strong> frente a 161 (28,9%).</li>
-    <li><strong>Desfasaje exacto de columnas en 170 registros (30,47%):</strong> al unificar respuestas provenientes de una variante del formulario que incluía una pregunta adicional sobre dedicación temporal, 170 filas quedaron corridas una columna a la derecha. Su columna <em>motivo de continuidad</em> recibió respuestas temporales y la columna <em>motivo de abandono</em> recibió en realidad su <strong>motivo de continuidad</strong>. El script separa la variable temporal (<code>dedicacion_tiempo</code>), <strong>recupera el 100% de los 558 motivos de continuidad</strong> y marca <code>NaN</code> en abandono para esos 170 registros, obteniendo <strong>n = 388 respuestas válidas y sin contaminación</strong> para analizar el churn.</li>
+    <li><strong>Diferencias de mayúsculas y minúsculas (90 registros):</strong> había 45 respuestas en frecuencia (<code>diariamente</code> y <code>Diariamente</code>, entre otras) y 45 en modo de juego (<code>multiplayer</code> y <code>singleplayer</code>) divididas por la escritura. Sin unificar, parecía ganar "Varias veces a la semana" (152 casos); una vez limpio, <strong>"Diariamente" queda primero con 168 respuestas (30,1%)</strong> frente a 161 (28,9%).</li>
+    <li><strong>170 filas con columnas corridas (30,47%):</strong> al unificar respuestas de dos versiones del formulario (una con una pregunta extra sobre dedicación de tiempo), 170 registros quedaron corridos una columna hacia la derecha. Así, en la columna de continuidad aparecían respuestas de tiempo y en la de abandono estaban en realidad los motivos de continuidad. El script separa la pregunta de tiempo en una columna nueva (<code>dedicacion_tiempo</code>), <strong>recupera los 558 motivos de continuidad reales</strong> y deja vacío el campo de abandono en esas 170 filas para no contaminar los resultados. Quedan así <strong>388 respuestas válidas</strong> para analizar el abandono.</li>
   </ul>
 
   <div class="figure-box">
-    <img src="../outputs/charts/02_impacto_limpieza.png" alt="Impacto de limpieza de datos" />
-    <div class="figure-caption"><strong>Figura 1.</strong> Auditoría de calidad antes y después del pipeline en Python (normalización de casing y recuperación de las 170 filas desplazadas).</div>
+    <img src="../outputs/charts/02_impacto_limpieza.png" alt="Comparación antes y después de limpiar" />
+    <div class="figure-caption"><strong>Figura 1.</strong> Cambios en los datos antes y después de correr la limpieza en Python.</div>
   </div>
 
-  <!-- 3. PERFIL DE CONSUMO -->
-  <h2>3. Perfil de Consumo: Plataformas, Frecuencia y Modo de Juego</h2>
+  <h2>3. Plataformas, frecuencia y modo de juego</h2>
   <p>
-    Sobre el total de <strong>558 jugadores</strong>, la <strong>PC</strong> se posiciona como la plataforma principal con <strong>248 casos (44,4%)</strong>, seguida por <strong>Consola</strong> con <strong>174 casos (31,2%)</strong> y <strong>Móvil</strong> con <strong>132 casos (23,7%)</strong>; apenas 4 encuestados respondieron <em>Todas</em> (3; 0,5%) o <em>Ninguno</em> (1; 0,2%). Respecto a la modalidad de juego (ya normalizada), predomina claramente el entorno <strong>Multiplayer con 361 casos (64,7%)</strong> frente a <strong>Singleplayer con 197 casos (35,3%)</strong>.
+    Entre las 558 personas encuestadas, la <strong>PC</strong> es la plataforma más elegida con <strong>248 casos (44,4%)</strong>, seguida por <strong>Consola</strong> con <strong>174 (31,2%)</strong> y <strong>Móvil</strong> con <strong>132 (23,7%)</strong>. Solo 4 personas eligieron "Todas" (3) o "Ninguno" (1). En cuanto al modo de juego, ya unificadas las mayúsculas, <strong>Multiplayer lidera con 361 respuestas (64,7%)</strong> frente a <strong>Singleplayer con 197 (35,3%)</strong>.
   </p>
   <p>
-    En términos de hábito semanal, el <strong>59,0% juega con alta frecuencia</strong> —<strong>Diariamente (168; 30,1%)</strong> o <strong>Varias veces a la semana (161; 28,9%)</strong>—, mientras que el 40,1% dedica entre 2 y 3 horas diarias (224 casos) y un 29,4% dedica 4 o más horas por día (164 casos).
+    Si miramos la frecuencia, el <strong>59,0% juega todos los días (168; 30,1%) o varias veces a la semana (161; 28,9%)</strong>. Además, el 40,1% juega entre 2 y 3 horas por día (224 personas) y el 29,4% dedica 4 horas o más por día (164 personas).
   </p>
 
   <div class="figure-box">
     <img src="../outputs/charts/01_plataformas_y_modo.png" alt="Plataformas y modo de juego" />
-    <div class="figure-caption"><strong>Figura 2.</strong> Distribución de plataforma principal elegida y preferencia de modo de juego tras normalización (n = 558).</div>
+    <div class="figure-caption"><strong>Figura 2.</strong> Plataforma principal y modo preferido sobre las 558 respuestas.</div>
   </div>
 
-  <!-- 4. RETENCIÓN Y ABANDONO -->
-  <h2>4. Factores de Retención vs. Factores de Abandono</h2>
+  <h2>4. Qué hace que sigan jugando y qué hace que abandonen</h2>
   <p>
-    Una vez recuperadas las 170 respuestas desplazadas, los <strong>558 motivos de continuidad</strong> muestran una concentración clara en el eje competitivo-social: <strong>Competitividad (163; 29,2%)</strong> y <strong>Jugar con amigos (125; 22,4%)</strong> explican en conjunto el <strong>51,6% de la retención</strong>. En un segundo bloque aparecen la dimensión narrativa y audiovisual —<strong>Historia (87; 15,6%)</strong> y <strong>Gráficos y estética (85; 15,2%)</strong>—, seguidos por Comunidad (40; 7,2%), Actualización y contenido nuevo (36; 6,5%) y Personalización (22; 3,9%).
+    Con las 558 respuestas de continuidad completas y depuradas, se ve que el costado competitivo y social domina: <strong>Competitividad (163; 29,2%)</strong> y <strong>Jugar con amigos (125; 22,4%)</strong> explican juntos el <strong>51,6%</strong>. Más atrás vienen <strong>Historia (87; 15,6%)</strong>, <strong>Gráficos y estética (85; 15,2%)</strong>, Comunidad (40; 7,2%), Actualización y contenido nuevo (36; 6,5%) y Personalización (22; 3,9%).
   </p>
 
   <div class="figure-box">
-    <img src="../outputs/charts/03_motivos_continuidad.png" alt="Motivos de continuidad" />
-    <div class="figure-caption"><strong>Figura 3.</strong> Principales motivos que sostienen la continuidad en un videojuego (n = 558 registros íntegros recuperados).</div>
+    <img src="../outputs/charts/03_motivos_continuidad.png" alt="Motivos para seguir jugando" />
+    <div class="figure-caption"><strong>Figura 3.</strong> Motivos principales para continuar jugando un videojuego (558 respuestas).</div>
   </div>
 
   <p>
-    Por el lado del abandono, el conjunto depurado (<strong>n = 388 respuestas válidas</strong>, libres de categorías cruzadas) confirma que el <strong>54,1% del churn</strong> responde directamente a factores técnicos o de diseño de producto: <strong>Juego repetitivo y aburrido (122; 31,4%)</strong> y <strong>Problemas técnicos —bugs/lag— (88; 22,7%)</strong>. Les siguen <strong>Cambio de intereses (80; 20,6%)</strong>, <strong>Falta de actualización (45; 11,6%)</strong>, Toxicidad en la comunidad (29; 7,5%) y Dificultad excesiva (24; 6,2%).
+    En los motivos de abandono, sobre las <strong>388 respuestas válidas</strong>, más de la mitad (<strong>54,1%</strong>) se concentra en dos factores directos del juego: que se vuelva <strong>repetitivo y aburrido (122; 31,4%)</strong> y los <strong>problemas técnicos como bugs o lag (88; 22,7%)</strong>. Luego aparecen el <strong>cambio de intereses (80; 20,6%)</strong>, la <strong>falta de actualización (45; 11,6%)</strong>, la toxicidad en la comunidad (29; 7,5%) y la dificultad excesiva (24; 6,2%).
   </p>
 
   <div class="figure-box">
     <img src="../outputs/charts/04_motivos_abandono.png" alt="Motivos de abandono" />
-    <div class="figure-caption"><strong>Figura 4.</strong> Principales factores de abandono / churn sobre las respuestas válidas depuradas (n = 388).</div>
+    <div class="figure-caption"><strong>Figura 4.</strong> Motivos principales para dejar un videojuego (388 respuestas válidas).</div>
   </div>
 
-  <!-- 5. CRUCES MULTIVARIABLES -->
   <div class="page-break"></div>
-  <h2>5. Análisis Multivariable: Plataforma, Género y Rango Etario</h2>
+  <h2>5. Cruces por plataforma, género y edad</h2>
 
-  <h3>5.1 Continuidad y abandono según plataforma</h3>
+  <h3>5.1 Según la plataforma</h3>
   <p>
-    Comparar porcentajes dentro de cada plataforma (eliminando el sesgo de tamaño muestral) revela perfiles bien diferenciados: en <strong>Consola</strong> la <strong>Competitividad</strong> lidera con <strong>37,4%</strong> (65 casos), en <strong>PC</strong> se equilibran <strong>Competitividad (29,0%)</strong> y <strong>Jugar con amigos (26,6%)</strong>, y en <strong>Móvil</strong> ganan protagonismo relativo <strong>Gráficos y estética (20,5%)</strong> y <strong>Actualizaciones (12,9%)</strong>.
+    Comparando los porcentajes dentro de cada grupo, en <strong>Consola</strong> sobresale la <strong>competitividad (37,4%)</strong>, en <strong>PC</strong> se reparten parejo la competitividad (29,0%) y jugar con amigos (26,6%), y en <strong>Móvil</strong> ganan mucho terreno los <strong>gráficos y estética (20,5%)</strong> junto con las actualizaciones (12,9%).
   </p>
 
   <div class="figure-box">
     <img src="../outputs/charts/05_continuidad_por_plataforma.png" alt="Continuidad por plataforma" />
-    <div class="figure-caption"><strong>Figura 5.</strong> Distribución porcentual de los motivos de continuidad dentro de cada plataforma principal (PC n=248, Consola n=174, Móvil n=132).</div>
+    <div class="figure-caption"><strong>Figura 5.</strong> Porcentaje de motivos para seguir jugando dentro de cada plataforma (PC: 248, Consola: 174, Móvil: 132).</div>
   </div>
 
   <table>
     <thead>
       <tr>
-        <th>Plataforma (Abandono, n=386)</th>
+        <th>Abandono por plataforma (386 casos)</th>
         <th class="num">Repetitivo</th>
         <th class="num">Prob. técnicos</th>
         <th class="num">Cambio interés</th>
@@ -392,39 +383,38 @@
   </table>
 
   <div class="callout">
-    <strong>Hallazgo clave por plataforma:</strong> mientras que en <strong>Consola</strong> el abandono está disparado por <strong>problemas técnicos (42,2%)</strong>, en <strong>Móvil</strong> el factor técnico es marginal (4,7%) y la caída responde casi por completo al <strong>estancamiento/repetitividad (42,4%)</strong> y la falta de variedad.
+    <strong>Diferencia clara entre plataformas:</strong> en <strong>Consola</strong> el abandono se dispara por <strong>problemas técnicos (42,2%)</strong>, mientras que en <strong>Móvil</strong> casi nadie deja por fallas técnicas (4,7%) y el problema principal es que el juego se vuelve <strong>repetitivo (42,4%)</strong>.
   </div>
 
-  <h3>5.2 Diferencias por género y rango etario</h3>
+  <h3>5.2 Según género y rango de edad</h3>
   <p>
-    El cruce por género evidencia preferencias claras: entre jugadores <strong>Masculinos (n=386)</strong> la retención se concentra en <strong>Competitividad (129; 33,4%)</strong> y <strong>Jugar con amigos (90; 23,3%)</strong>; en cambio, entre jugadoras <strong>Femeninas (n=134)</strong> lideran <strong>Jugar con amigos (31; 23,1%)</strong> y <strong>Gráficos y estética (29; 21,6%)</strong> por encima de Competitividad (26; 19,4%). En abandono (n=388), las jugadoras abandonan principalmente por <strong>juego repetitivo (37/84; 44,0%)</strong> y cambio de intereses (18; 21,4%), mientras que en varones pesan fuerte tanto el juego repetitivo (84/289; 29,1%) como los <strong>problemas técnicos (75; 26,0%)</strong> y la toxicidad (24 vs. 1 caso en mujeres).
+    Por género también hay matices claros. Entre los varones (386), los motivos principales para seguir son la <strong>competitividad (129; 33,4%)</strong> y <strong>jugar con amigos (90; 23,3%)</strong>. Entre las mujeres (134), lideran <strong>jugar con amigos (31; 23,1%)</strong> y los <strong>gráficos y estética (29; 21,6%)</strong> por encima de la competitividad (26; 19,4%). Al momento de abandonar, en las mujeres pesa sobre todo el <strong>juego repetitivo (37 de 84; 44,0%)</strong>, mientras que en los varones se reparte entre juego repetitivo (84 de 289; 29,1%), problemas técnicos (75; 26,0%) y toxicidad (24 casos frente a 1 en mujeres).
   </p>
 
   <div class="figure-box">
-    <img src="../outputs/charts/06_abandono_por_edad.png" alt="Mapa de calor abandono por edad" />
-    <div class="figure-caption"><strong>Figura 6.</strong> Mapa de calor de causas de abandono según rango etario sobre respuestas válidas (n = 388).</div>
+    <img src="../outputs/charts/06_abandono_por_edad.png" alt="Abandono por rango de edad" />
+    <div class="figure-caption"><strong>Figura 6.</strong> Motivos de abandono según el rango de edad (388 respuestas válidas).</div>
   </div>
 
   <p>
-    Por edad, el mapa de calor muestra dos focos nítidos: en el tramo <strong>16–20 años</strong> la intolerancia a <strong>problemas técnicos (54 casos)</strong> es el principal disparador de abandono, mientras que en <strong>21–25 años</strong> dominan el <strong>juego repetitivo (53 casos)</strong> y el <strong>cambio de intereses (36 casos)</strong>, reflejando una audiencia más crítica respecto de la profundidad y renovación del contenido.
+    En el cruce por edad se destacan dos bloques: entre los <strong>16 y 20 años</strong> el principal motivo de abandono son los <strong>problemas técnicos (54 casos)</strong>, mientras que entre los <strong>21 y 25 años</strong> pesan más el <strong>juego repetitivo (53 casos)</strong> y el <strong>cambio de intereses (36 casos)</strong>.
   </p>
 
-  <!-- 6. CONCLUSIONES Y RECOMENDACIONES -->
-  <h2>6. Conclusiones y Recomendaciones Accionables</h2>
+  <h2>6. Conclusiones</h2>
   <ul>
-    <li><strong>Para equipos de desarrollo y producto:</strong> dado que el <strong>54,1% del abandono</strong> deriva de repetitividad y fallas técnicas (especialmente críticas en Consola y en el segmento 16–20 años), priorizar estabilidad/rendimiento (QA, control de lag/bugs) y ciclos regulares de contenido nuevo tiene el mayor retorno sobre la retención.</li>
-    <li><strong>Para diseño de mecánicas sociales:</strong> el vínculo competitivo y cooperativo (51,6% de la continuidad y 64,7% de preferencia Multiplayer) indica que invertir en emparejamiento justo, juego con amigos y moderación contra la toxicidad sostiene el engagement a largo plazo.</li>
-    <li><strong>Para la práctica de ingeniería de datos:</strong> auditar y validar el esquema antes de visualizar fue decisivo; sin el pipeline automatizado en Python, el 30,5% de los registros habría distorsionado las métricas de abandono y ocultado que el consumo diario lidera la frecuencia real.</li>
+    <li><strong>Calidad técnica y contenido nuevo:</strong> como el 54,1% de los abandonos se explica por juegos repetitivos o fallas técnicas (bugs y lag), cuidar el rendimiento y renovar contenido es lo que más impacta en retener jugadores, sobre todo en Consola y en el público de 16 a 20 años.</li>
+    <li><strong>El peso de jugar acompañado:</strong> más de la mitad sigue jugando por competir o compartir partidas con amigos, y casi dos tercios prefieren el modo multiplayer. Cuidar la experiencia social y reducir la toxicidad ayuda a sostener la comunidad.</li>
+    <li><strong>Importancia de revisar los datos antes de analizar:</strong> sin el script de limpieza en Python, el 30,5% de la encuesta habría ensuciado las cifras de abandono y habría escondido que el uso diario es la frecuencia más alta.</li>
   </ul>
 
   <div class="callout warn">
-    <strong>Reproducibilidad y validación:</strong> el dataset original anónimo, el script ETL (<code>src/clean_data.py</code>), la generación automatizada de gráficos (<code>src/generate_charts.py</code>) y las 3 pruebas unitarias de integridad (<code>tests/test_pipeline.py</code>) están disponibles públicamente en
+    <strong>Código y datos abiertos:</strong> el Excel anónimo, los scripts de limpieza y gráficos en Python y las pruebas unitarias están disponibles en
     <a href="https://github.com/exe-rios/gaming-retention-analysis">github.com/exe-rios/gaming-retention-analysis</a>.
   </div>
 
   <div class="footer-note">
-    <span><strong>Referencia académica:</strong> Kappes, A. (2025). <em>Estadística descriptiva: Unidad 1</em>. Tecnicatura Superior en Desarrollo de Software, ITEC El Molino.</span>
-    <span><a href="https://www.linkedin.com/in/exequiel-rios/">linkedin.com/in/exequiel-rios</a> · <a href="https://exe-rios.github.io/mi-porfolio/">Portfolio</a></span>
+    <span><strong>Referencia:</strong> Kappes, A. (2025). <em>Estadística descriptiva: Unidad 1</em>. ITEC El Molino.</span>
+    <span><a href="https://www.linkedin.com/in/exequiel-rios/">linkedin.com/in/exequiel-rios</a> | <a href="https://exe-rios.github.io/mi-porfolio/">Portfolio</a></span>
   </div>
 </body>
 </html>
