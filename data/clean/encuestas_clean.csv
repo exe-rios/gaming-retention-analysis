@@ -1,0 +1,559 @@
+﻿rango_edad,genero,anios_jugando,plataforma,genero_videojuego,frecuencia,horas_por_dia,modo_juego,motivo_continuidad,motivo_abandono,dedicacion_tiempo,registro_desplazado
+21-25 años,Masculino,De 15 a 19 años,PC,Estrategia,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Cambio de intereses,,False
+21-25 años,Masculino,De 15 a 19 años,PC,Estrategia,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Toxicidad en la comunidad,,False
+21-25 años,Masculino,De 15 a 19 años,Móvil,Deportes,Diariamente,De 0 a 1hs,Multiplayer,Historia,Cambio de intereses,,False
+26-30 años,Masculino,De 15 a 19 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Cambio de intereses,,False
+21-25 años,Masculino,De 10 a 14 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 15 a 19 años,PC,Deportes,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 4 a 9 años,PC,FPS,Varias veces a la semana,De 4 a 5hs,Multiplayer,Gráficos y estética,Toxicidad en la comunidad,,False
+21-25 años,Masculino,De 10 a 14 años,PC,RPG,Varias veces a la semana,De 0 a 1hs,Multiplayer,Competitividad,Falta de actualización,,False
+26-30 años,Masculino,De 4 a 9 años,PC,Acción/Aventura,Diariamente,De 4 a 5hs,Multiplayer,Comunidad,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 15 a 19 años,PC,RPG,Una vez a la semana,De 0 a 1hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 15 a 19 años,Móvil,Estrategia,Raramente,De 0 a 1hs,Multiplayer,Competitividad,Dificultad excesiva,,False
+21-25 años,Masculino,De 4 a 9 años,PC,RPG,Varias veces a la semana,De 2 a 3hs,Multiplayer,Historia,"Problemas técnicos (bug, lag)",,False
+21-25 años,Masculino,De 15 a 19 años,Móvil,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Multiplayer,Historia,Cambio de intereses,,False
+16-20 años,Masculino,De 10 a 14 años,Consola,Acción/Aventura,Diariamente,De 2 a 3hs,Multiplayer,Historia,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 15 a 19 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Multiplayer,Competitividad,Cambio de intereses,,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,"Problemas técnicos (bug, lag)",,False
+21-25 años,Masculino,De 4 a 9 años,Móvil,RPG,Diariamente,De 2 a 3hs,Singleplayer,Actualización y contenido nuevo,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Diariamente,De 2 a 3hs,Singleplayer,Historia,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 4 a 9 años,PC,Estrategia,Diariamente,De 2 a 3hs,Multiplayer,Historia,Juego repetitivo y aburrido,,False
+26-30 años,Femenino,De 10 a 14 años,Móvil,Estrategia,Varias veces a la semana,De 0 a 1hs,Singleplayer,Actualización y contenido nuevo,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 0 a 4 años,Consola,Deportes,Raramente,De 0 a 1hs,Singleplayer,Gráficos y estética,Cambio de intereses,,False
+21-25 años,Femenino,De 0 a 4 años,PC,Acción/Aventura,Raramente,De 0 a 1hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 20 a 24 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 4 a 9 años,PC,Estrategia,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 15 a 19 años,Consola,Acción/Aventura,Raramente,De 0 a 1hs,Singleplayer,Historia,Cambio de intereses,,False
+21-25 años,Masculino,De 4 a 9 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Singleplayer,Personalización,Juego repetitivo y aburrido,,False
+16-20 años,Femenino,De 4 a 9 años,Móvil,FPS,Varias veces a la semana,De 0 a 1hs,Multiplayer,Personalización,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 20 a 24 años,Consola,Acción/Aventura,Varias veces al mes,Más de 5hs,Multiplayer,Historia,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Multiplayer,Comunidad,Juego repetitivo y aburrido,,False
+16-20 años,Femenino,De 10 a 14 años,Consola,Deportes,Raramente,De 0 a 1hs,Singleplayer,Gráficos y estética,Dificultad excesiva,,False
+21-25 años,Masculino,De 15 a 19 años,PC,FPS,Diariamente,Más de 5hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 10 a 14 años,PC,RPG,Diariamente,De 4 a 5hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 15 a 19 años,PC,Acción/Aventura,Diariamente,De 2 a 3hs,Singleplayer,Historia,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 15 a 19 años,Consola,RPG,Varias veces a la semana,De 0 a 1hs,Singleplayer,Historia,Cambio de intereses,,False
+21-25 años,Masculino,De 4 a 9 años,PC,RPG,Diariamente,De 4 a 5hs,Multiplayer,Gráficos y estética,"Problemas técnicos (bug, lag)",,False
+26-30 años,Masculino,De 15 a 19 años,Consola,Estrategia,Una vez a la semana,De 4 a 5hs,Multiplayer,Actualización y contenido nuevo,Toxicidad en la comunidad,,False
+21-25 años,Femenino,De 0 a 4 años,Móvil,Estrategia,Raramente,De 0 a 1hs,Multiplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 10 a 14 años,PC,Estrategia,Varias veces al mes,De 4 a 5hs,Singleplayer,Competitividad,Juego repetitivo y aburrido,,False
+16-20 años,Femenino,De 4 a 9 años,Móvil,Estrategia,Varias veces a la semana,De 2 a 3hs,Singleplayer,Competitividad,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 0 a 1hs,Singleplayer,Competitividad,Juego repetitivo y aburrido,,False
+11-15 años,Masculino,De 10 a 14 años,Consola,Otros,Varias veces al mes,De 4 a 5hs,Singleplayer,Actualización y contenido nuevo,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 10 a 14 años,Consola,Deportes,Diariamente,De 0 a 1hs,Multiplayer,Historia,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 10 a 14 años,PC,Otros,Diariamente,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 4 a 9 años,PC,Acción/Aventura,Raramente,De 0 a 1hs,Singleplayer,Historia,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 0 a 4 años,Móvil,Estrategia,Diariamente,De 0 a 1hs,Singleplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 0 a 1hs,Singleplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 10 a 14 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 15 a 19 años,Móvil,Acción/Aventura,Diariamente,De 0 a 1hs,Multiplayer,Jugar con amigos,Dificultad excesiva,,False
+21-25 años,Masculino,De 15 a 19 años,PC,FPS,Diariamente,De 4 a 5hs,Multiplayer,Competitividad,Cambio de intereses,,False
+26-30 años,Masculino,De 10 a 14 años,PC,FPS,Varias veces al mes,De 0 a 1hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 4 a 9 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 0 a 4 años,Móvil,Estrategia,Raramente,De 0 a 1hs,Singleplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 15 a 19 años,PC,Acción/Aventura,Diariamente,De 4 a 5hs,Singleplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 0 a 4 años,Móvil,FPS,Raramente,De 0 a 1hs,Singleplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 10 a 14 años,Móvil,Acción/Aventura,Varias veces a la semana,De 0 a 1hs,Singleplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 10 a 14 años,Móvil,Estrategia,Diariamente,De 2 a 3hs,Singleplayer,Comunidad,Dificultad excesiva,,False
+21-25 años,Masculino,De 10 a 14 años,Consola,Acción/Aventura,Varias veces a la semana,De 0 a 1hs,Singleplayer,Gráficos y estética,Cambio de intereses,,False
+16-20 años,Masculino,De 10 a 14 años,Todas,Acción/Aventura,Varias veces al mes,De 2 a 3hs,Singleplayer,Historia,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 0 a 1hs,Multiplayer,Gráficos y estética,Cambio de intereses,,False
+16-20 años,Masculino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 0 a 1hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 4 a 9 años,Consola,Acción/Aventura,Una vez a la semana,De 0 a 1hs,Singleplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 10 a 14 años,Consola,Acción/Aventura,Varias veces al mes,De 2 a 3hs,Singleplayer,Historia,Juego repetitivo y aburrido,,False
+26-30 años,Femenino,De 20 a 24 años,Consola,FPS,Diariamente,De 2 a 3hs,Multiplayer,Jugar con amigos,Falta de actualización,,False
+26-30 años,Masculino,De 20 a 24 años,PC,Acción/Aventura,Varias veces a la semana,De 0 a 1hs,Singleplayer,Historia,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 15 a 19 años,PC,FPS,Varias veces al mes,De 2 a 3hs,Multiplayer,Gráficos y estética,Falta de actualización,,False
+26-30 años,Masculino,De 10 a 14 años,Consola,Estrategia,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 0 a 4 años,Móvil,Acción/Aventura,Diariamente,De 0 a 1hs,Multiplayer,Gráficos y estética,Toxicidad en la comunidad,,False
+21-25 años,Femenino,De 10 a 14 años,PC,Acción/Aventura,Diariamente,De 2 a 3hs,Singleplayer,Competitividad,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 10 a 14 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Multiplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 15 a 19 años,PC,Deportes,Diariamente,De 0 a 1hs,Singleplayer,Actualización y contenido nuevo,Cambio de intereses,,False
+21-25 años,Masculino,De 0 a 4 años,Consola,Deportes,Raramente,De 0 a 1hs,Multiplayer,Competitividad,Cambio de intereses,,False
+16-20 años,Masculino,De 4 a 9 años,PC,FPS,Varias veces a la semana,Más de 5hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Femenino,De 4 a 9 años,Móvil,FPS,Varias veces al mes,De 0 a 1hs,Multiplayer,Personalización,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 4 a 9 años,PC,Acción/Aventura,Raramente,De 2 a 3hs,Multiplayer,Jugar con amigos,Falta de actualización,,False
+16-20 años,Femenino,De 0 a 4 años,Móvil,FPS,Raramente,De 0 a 1hs,Singleplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+11-15 años,Masculino,De 4 a 9 años,Consola,Otros,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+16-20 años,Femenino,De 10 a 14 años,Móvil,Estrategia,Varias veces a la semana,De 2 a 3hs,Multiplayer,Actualización y contenido nuevo,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 20 a 24 años,Consola,FPS,Diariamente,De 4 a 5hs,Multiplayer,Actualización y contenido nuevo,"Problemas técnicos (bug, lag)",,False
+Más de 30 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Diariamente,De 4 a 5hs,Multiplayer,Jugar con amigos,Dificultad excesiva,,False
+Más de 30 años,Masculino,Más de 24 años,Consola,Otros,Varias veces a la semana,De 2 a 3hs,Multiplayer,Historia,Falta de actualización,,False
+Más de 30 años,Masculino,Más de 24 años,PC,Acción/Aventura,Diariamente,De 4 a 5hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 15 a 19 años,Consola,Otros,Diariamente,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+Más de 30 años,Masculino,De 4 a 9 años,Consola,Acción/Aventura,Diariamente,De 4 a 5hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+16-20 años,Femenino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 0 a 1hs,Multiplayer,Competitividad,Cambio de intereses,,False
+16-20 años,Masculino,De 10 a 14 años,Móvil,Acción/Aventura,Raramente,De 2 a 3hs,Multiplayer,Comunidad,Juego repetitivo y aburrido,,False
+26-30 años,Femenino,De 0 a 4 años,Móvil,FPS,Varias veces a la semana,De 0 a 1hs,Singleplayer,Competitividad,Cambio de intereses,,False
+21-25 años,Masculino,De 0 a 4 años,Móvil,Deportes,Raramente,De 0 a 1hs,Singleplayer,Actualización y contenido nuevo,Juego repetitivo y aburrido,,False
+Más de 30 años,Masculino,De 0 a 4 años,Consola,FPS,Raramente,De 0 a 1hs,Multiplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 10 a 14 años,Móvil,Otros,Raramente,De 0 a 1hs,Singleplayer,Competitividad,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 10 a 14 años,Móvil,Acción/Aventura,Diariamente,De 2 a 3hs,Multiplayer,Actualización y contenido nuevo,Juego repetitivo y aburrido,,False
+Más de 30 años,Masculino,De 0 a 4 años,Móvil,Estrategia,Una vez a la semana,De 2 a 3hs,Multiplayer,Historia,Juego repetitivo y aburrido,,False
+Más de 30 años,Femenino,De 0 a 4 años,Móvil,Deportes,Una vez a la semana,De 0 a 1hs,Multiplayer,Gráficos y estética,Dificultad excesiva,,False
+26-30 años,Masculino,De 4 a 9 años,Móvil,Acción/Aventura,Diariamente,De 2 a 3hs,Multiplayer,Gráficos y estética,Falta de actualización,,False
+Más de 30 años,Masculino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 0 a 1hs,Multiplayer,Gráficos y estética,Dificultad excesiva,,False
+16-20 años,Masculino,De 4 a 9 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+10 años o menos,Femenino,De 0 a 4 años,Móvil,Acción/Aventura,Diariamente,De 2 a 3hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 0 a 4 años,PC,Acción/Aventura,Varias veces a la semana,De 4 a 5hs,Multiplayer,Actualización y contenido nuevo,Juego repetitivo y aburrido,,False
+16-20 años,Femenino,De 0 a 4 años,Móvil,RPG,Raramente,De 2 a 3hs,Singleplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Femenino,De 4 a 9 años,Móvil,RPG,Varias veces al mes,De 0 a 1hs,Singleplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+26-30 años,Femenino,De 0 a 4 años,Móvil,Estrategia,Varias veces al mes,De 0 a 1hs,Singleplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 10 a 14 años,PC,FPS,Una vez a la semana,De 2 a 3hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+Más de 30 años,Femenino,De 4 a 9 años,Móvil,Acción/Aventura,Una vez a la semana,De 0 a 1hs,Singleplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 15 a 19 años,PC,Acción/Aventura,Diariamente,De 4 a 5hs,Singleplayer,Historia,Juego repetitivo y aburrido,,False
+16-20 años,Femenino,De 10 a 14 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Cambio de intereses,,False
+26-30 años,Masculino,De 0 a 4 años,Móvil,RPG,Varias veces a la semana,De 0 a 1hs,Singleplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+Más de 30 años,Prefiero no decirlo,De 4 a 9 años,Consola,Deportes,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 0 a 4 años,PC,Acción/Aventura,Varias veces al mes,Más de 5hs,Multiplayer,Jugar con amigos,Dificultad excesiva,,False
+10 años o menos,Masculino,De 0 a 4 años,Consola,FPS,Diariamente,De 2 a 3hs,Multiplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+21-25 años,Prefiero no decirlo,De 4 a 9 años,PC,FPS,Varias veces a la semana,De 0 a 1hs,Multiplayer,Comunidad,"Problemas técnicos (bug, lag)",,False
+11-15 años,Femenino,De 0 a 4 años,Consola,Estrategia,Varias veces a la semana,De 2 a 3hs,Singleplayer,Personalización,Dificultad excesiva,,False
+11-15 años,Femenino,De 0 a 4 años,PC,Acción/Aventura,Varias veces a la semana,De 4 a 5hs,Singleplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+16-20 años,Femenino,De 4 a 9 años,Consola,RPG,Varias veces a la semana,De 0 a 1hs,Multiplayer,Historia,Cambio de intereses,,False
+21-25 años,Masculino,De 10 a 14 años,Móvil,FPS,Diariamente,De 2 a 3hs,Multiplayer,Actualización y contenido nuevo,Dificultad excesiva,,False
+26-30 años,Prefiero no decirlo,De 10 a 14 años,Consola,Estrategia,Varias veces al mes,De 2 a 3hs,Multiplayer,Comunidad,Toxicidad en la comunidad,,False
+16-20 años,Prefiero no decirlo,De 0 a 4 años,PC,Acción/Aventura,Varias veces al mes,De 2 a 3hs,Multiplayer,Competitividad,Cambio de intereses,,False
+21-25 años,Masculino,De 0 a 4 años,Móvil,Acción/Aventura,Varias veces a la semana,De 0 a 1hs,Multiplayer,Jugar con amigos,Dificultad excesiva,,False
+21-25 años,Femenino,De 4 a 9 años,PC,RPG,Una vez a la semana,De 0 a 1hs,Multiplayer,Actualización y contenido nuevo,"Problemas técnicos (bug, lag)",,False
+21-25 años,Femenino,De 0 a 4 años,Consola,RPG,Varias veces a la semana,De 4 a 5hs,Multiplayer,Personalización,Juego repetitivo y aburrido,,False
+16-20 años,Femenino,De 4 a 9 años,Consola,RPG,Una vez a la semana,De 0 a 1hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 0 a 4 años,PC,RPG,Diariamente,De 2 a 3hs,Multiplayer,Jugar con amigos,Dificultad excesiva,,False
+11-15 años,Masculino,De 20 a 24 años,Consola,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 4 a 9 años,Consola,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+11-15 años,Masculino,De 0 a 4 años,Consola,FPS,Varias veces al mes,De 0 a 1hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+21-25 años,Prefiero no decirlo,De 4 a 9 años,Consola,FPS,Varias veces al mes,De 0 a 1hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Femenino,De 15 a 19 años,PC,FPS,Varias veces al mes,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+16-20 años,Femenino,De 10 a 14 años,Móvil,Estrategia,Varias veces a la semana,De 0 a 1hs,Singleplayer,Competitividad,Dificultad excesiva,,False
+16-20 años,Masculino,De 15 a 19 años,Móvil,Deportes,Varias veces al mes,De 0 a 1hs,Singleplayer,Actualización y contenido nuevo,Cambio de intereses,,False
+16-20 años,Masculino,De 10 a 14 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Comunidad,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 10 a 14 años,PC,Otros,Diariamente,De 2 a 3hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 4 a 9 años,Móvil,FPS,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 15 a 19 años,PC,Otros,Diariamente,De 4 a 5hs,Singleplayer,Comunidad,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 0 a 4 años,Consola,Deportes,Varias veces a la semana,De 2 a 3hs,Multiplayer,Historia,Toxicidad en la comunidad,,False
+16-20 años,Masculino,De 4 a 9 años,Móvil,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Personalización,Toxicidad en la comunidad,,False
+16-20 años,Masculino,De 15 a 19 años,PC,FPS,Diariamente,Más de 5hs,Multiplayer,Historia,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,PC,RPG,Diariamente,De 4 a 5hs,Singleplayer,Personalización,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 4 a 9 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,"Problemas técnicos (bug, lag)",,False
+21-25 años,Masculino,De 20 a 24 años,Móvil,Deportes,Varias veces a la semana,De 2 a 3hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 0 a 1hs,Multiplayer,Historia,Toxicidad en la comunidad,,False
+16-20 años,Masculino,De 4 a 9 años,PC,Acción/Aventura,Varias veces a la semana,De 0 a 1hs,Singleplayer,Historia,"Problemas técnicos (bug, lag)",,False
+16-20 años,Femenino,De 0 a 4 años,Móvil,FPS,Varias veces a la semana,De 0 a 1hs,Singleplayer,Personalización,Cambio de intereses,,False
+16-20 años,Masculino,De 10 a 14 años,PC,FPS,Diariamente,Más de 5hs,Multiplayer,Jugar con amigos,"Problemas técnicos (bug, lag)",,False
+21-25 años,Masculino,De 0 a 4 años,Móvil,Deportes,Raramente,De 0 a 1hs,Multiplayer,Historia,Toxicidad en la comunidad,,False
+26-30 años,Masculino,De 20 a 24 años,PC,RPG,Diariamente,De 4 a 5hs,Singleplayer,Historia,Cambio de intereses,,False
+26-30 años,Femenino,De 0 a 4 años,PC,Estrategia,Raramente,De 2 a 3hs,Singleplayer,Actualización y contenido nuevo,Cambio de intereses,,False
+16-20 años,Masculino,De 4 a 9 años,Móvil,Deportes,Varias veces a la semana,De 0 a 1hs,Singleplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 15 a 19 años,PC,Otros,Diariamente,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+11-15 años,Masculino,De 4 a 9 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,"Problemas técnicos (bug, lag)",,False
+11-15 años,Masculino,De 10 a 14 años,Consola,Acción/Aventura,Diariamente,Más de 5hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+Más de 30 años,Femenino,De 0 a 4 años,Móvil,Acción/Aventura,Diariamente,De 2 a 3hs,Singleplayer,Actualización y contenido nuevo,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 0 a 4 años,Móvil,FPS,Una vez a la semana,De 0 a 1hs,Singleplayer,Competitividad,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 4 a 9 años,Consola,FPS,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+21-25 años,Femenino,De 0 a 4 años,Consola,FPS,Diariamente,De 0 a 1hs,Singleplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 4 a 9 años,Consola,RPG,Diariamente,De 4 a 5hs,Singleplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+Más de 30 años,Masculino,De 15 a 19 años,PC,Deportes,Diariamente,Más de 5hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 4 a 9 años,Consola,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Gráficos y estética,Toxicidad en la comunidad,,False
+21-25 años,Femenino,De 0 a 4 años,Móvil,Estrategia,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,Falta de actualización,,False
+Más de 30 años,Masculino,De 15 a 19 años,Consola,Deportes,Varias veces a la semana,Más de 5hs,Singleplayer,Gráficos y estética,Falta de actualización,,False
+16-20 años,Femenino,De 0 a 4 años,Móvil,RPG,Una vez a la semana,De 2 a 3hs,Singleplayer,Jugar con amigos,"Problemas técnicos (bug, lag)",,False
+11-15 años,Masculino,De 10 a 14 años,PC,Estrategia,Una vez a la semana,De 4 a 5hs,Multiplayer,Comunidad,Dificultad excesiva,,False
+Más de 30 años,Femenino,De 20 a 24 años,Consola,FPS,Una vez a la semana,De 2 a 3hs,Multiplayer,Comunidad,Toxicidad en la comunidad,,False
+16-20 años,Masculino,De 15 a 19 años,Móvil,Deportes,Raramente,De 4 a 5hs,Multiplayer,Competitividad,Falta de actualización,,False
+11-15 años,Masculino,De 20 a 24 años,Consola,FPS,Varias veces a la semana,De 4 a 5hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 0 a 4 años,PC,FPS,Raramente,De 0 a 1hs,Singleplayer,Historia,Falta de actualización,,False
+26-30 años,Masculino,De 10 a 14 años,Móvil,Estrategia,Una vez a la semana,De 4 a 5hs,Singleplayer,Comunidad,Toxicidad en la comunidad,,False
+21-25 años,Masculino,De 4 a 9 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Singleplayer,Historia,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 4 a 9 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 4 a 9 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 4 a 9 años,Consola,Estrategia,Raramente,De 0 a 1hs,Singleplayer,Jugar con amigos,Cambio de intereses,,False
+10 años o menos,Prefiero no decirlo,Más de 24 años,PC,Estrategia,Diariamente,Más de 5hs,Multiplayer,Comunidad,Toxicidad en la comunidad,,False
+21-25 años,Femenino,De 15 a 19 años,PC,Acción/Aventura,Una vez a la semana,De 2 a 3hs,Multiplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 10 a 14 años,Consola,Deportes,Raramente,De 0 a 1hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 4 a 9 años,PC,FPS,Varias veces a la semana,De 0 a 1hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 15 a 19 años,PC,Deportes,Diariamente,De 2 a 3hs,Singleplayer,Competitividad,Cambio de intereses,,False
+21-25 años,Femenino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 0 a 1hs,Singleplayer,Competitividad,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 10 a 14 años,PC,FPS,Varias veces al mes,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+16-20 años,Masculino,De 10 a 14 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 15 a 19 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Femenino,De 15 a 19 años,PC,Acción/Aventura,Varias veces al mes,De 2 a 3hs,Singleplayer,Historia,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 4 a 9 años,PC,Estrategia,Varias veces al mes,De 0 a 1hs,Multiplayer,Gráficos y estética,Falta de actualización,,False
+26-30 años,Masculino,Más de 24 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Competitividad,Cambio de intereses,,False
+21-25 años,Masculino,De 4 a 9 años,Consola,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+Más de 30 años,Masculino,Más de 24 años,PC,FPS,Diariamente,De 2 a 3hs,Singleplayer,Actualización y contenido nuevo,Falta de actualización,,False
+21-25 años,Femenino,De 10 a 14 años,Móvil,Estrategia,Una vez a la semana,De 0 a 1hs,Multiplayer,Jugar con amigos,Dificultad excesiva,,False
+21-25 años,Masculino,De 10 a 14 años,Móvil,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Multiplayer,Actualización y contenido nuevo,Toxicidad en la comunidad,,False
+10 años o menos,Masculino,De 0 a 4 años,Consola,Acción/Aventura,Varias veces a la semana,De 0 a 1hs,Singleplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+16-20 años,Femenino,De 4 a 9 años,Móvil,Estrategia,Varias veces a la semana,De 2 a 3hs,Multiplayer,Historia,Dificultad excesiva,,False
+16-20 años,Femenino,De 4 a 9 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Femenino,De 4 a 9 años,Consola,Estrategia,Varias veces a la semana,De 2 a 3hs,Multiplayer,Gráficos y estética,"Problemas técnicos (bug, lag)",,False
+21-25 años,Masculino,De 10 a 14 años,PC,Estrategia,Diariamente,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 10 a 14 años,Móvil,RPG,Varias veces a la semana,De 2 a 3hs,Singleplayer,Historia,Falta de actualización,,False
+26-30 años,Femenino,De 0 a 4 años,PC,FPS,Diariamente,De 0 a 1hs,Singleplayer,Gráficos y estética,Falta de actualización,,False
+11-15 años,Prefiero no decirlo,De 4 a 9 años,PC,Deportes,Varias veces a la semana,Más de 5hs,Multiplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+Más de 30 años,Masculino,Más de 24 años,PC,FPS,Diariamente,Más de 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+21-25 años,Masculino,De 10 a 14 años,Consola,RPG,Varias veces a la semana,De 2 a 3hs,Singleplayer,Historia,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 4 a 9 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 4 a 9 años,PC,Acción/Aventura,Diariamente,De 4 a 5hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+11-15 años,Femenino,De 4 a 9 años,Consola,FPS,Varias veces a la semana,De 4 a 5hs,Multiplayer,Comunidad,"Problemas técnicos (bug, lag)",,False
+26-30 años,Masculino,De 20 a 24 años,PC,RPG,Diariamente,De 2 a 3hs,Multiplayer,Historia,Falta de actualización,,False
+21-25 años,Masculino,De 15 a 19 años,Consola,Deportes,Diariamente,De 2 a 3hs,Multiplayer,Actualización y contenido nuevo,Juego repetitivo y aburrido,,False
+Más de 30 años,Masculino,Más de 24 años,PC,FPS,Diariamente,Más de 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 10 a 14 años,Consola,Estrategia,Diariamente,De 0 a 1hs,Multiplayer,Jugar con amigos,Toxicidad en la comunidad,,False
+21-25 años,Femenino,De 4 a 9 años,Móvil,RPG,Diariamente,De 0 a 1hs,Singleplayer,Actualización y contenido nuevo,Falta de actualización,,False
+26-30 años,Prefiero no decirlo,De 10 a 14 años,Consola,Deportes,Diariamente,De 2 a 3hs,Singleplayer,Actualización y contenido nuevo,Falta de actualización,,False
+21-25 años,Femenino,De 0 a 4 años,Móvil,Estrategia,Diariamente,De 0 a 1hs,Multiplayer,Jugar con amigos,Dificultad excesiva,,False
+16-20 años,Masculino,De 10 a 14 años,PC,Estrategia,Varias veces al mes,De 0 a 1hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 10 a 14 años,PC,FPS,Una vez a la semana,De 0 a 1hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 0 a 4 años,PC,Deportes,Raramente,De 0 a 1hs,Multiplayer,Historia,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 10 a 14 años,Consola,Deportes,Raramente,De 0 a 1hs,Singleplayer,Jugar con amigos,Falta de actualización,,False
+16-20 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 10 a 14 años,PC,Otros,Diariamente,De 2 a 3hs,Singleplayer,Historia,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Diariamente,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 10 a 14 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Cambio de intereses,,False
+21-25 años,Femenino,De 4 a 9 años,PC,FPS,Diariamente,De 2 a 3hs,Singleplayer,Jugar con amigos,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 0 a 4 años,Móvil,Estrategia,Varias veces al mes,De 2 a 3hs,Multiplayer,Jugar con amigos,Falta de actualización,,False
+16-20 años,Femenino,De 4 a 9 años,Consola,Acción/Aventura,Varias veces al mes,De 0 a 1hs,Multiplayer,Gráficos y estética,Cambio de intereses,,False
+26-30 años,Masculino,De 10 a 14 años,Consola,FPS,Diariamente,Más de 5hs,Multiplayer,Historia,"Problemas técnicos (bug, lag)",,False
+11-15 años,Masculino,De 0 a 4 años,Consola,RPG,Diariamente,De 2 a 3hs,Multiplayer,Gráficos y estética,Falta de actualización,,False
+16-20 años,Femenino,De 0 a 4 años,PC,Acción/Aventura,Diariamente,De 2 a 3hs,Singleplayer,Competitividad,Falta de actualización,,False
+Más de 30 años,Masculino,De 4 a 9 años,Consola,RPG,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Falta de actualización,,False
+21-25 años,Femenino,De 0 a 4 años,Móvil,RPG,Diariamente,Más de 5hs,Singleplayer,Historia,Juego repetitivo y aburrido,,False
+11-15 años,Femenino,De 0 a 4 años,PC,Acción/Aventura,Diariamente,De 0 a 1hs,Singleplayer,Gráficos y estética,Falta de actualización,,False
+16-20 años,Masculino,De 0 a 4 años,Consola,RPG,Varias veces a la semana,De 2 a 3hs,Singleplayer,Historia,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 4 a 9 años,PC,Estrategia,Varias veces al mes,De 4 a 5hs,Singleplayer,Comunidad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 10 a 14 años,Consola,Acción/Aventura,Una vez a la semana,De 2 a 3hs,Multiplayer,Gráficos y estética,Falta de actualización,,False
+21-25 años,Masculino,De 0 a 4 años,Consola,FPS,Varias veces a la semana,De 0 a 1hs,Multiplayer,Jugar con amigos,Dificultad excesiva,,False
+21-25 años,Prefiero no decirlo,De 0 a 4 años,Móvil,RPG,Varias veces a la semana,De 2 a 3hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+21-25 años,Masculino,De 4 a 9 años,PC,RPG,Una vez a la semana,De 2 a 3hs,Multiplayer,Competitividad,Toxicidad en la comunidad,,False
+16-20 años,Femenino,De 0 a 4 años,Móvil,Estrategia,Varias veces a la semana,De 0 a 1hs,Multiplayer,Jugar con amigos,"Problemas técnicos (bug, lag)",,False
+21-25 años,Prefiero no decirlo,De 4 a 9 años,PC,RPG,Varias veces a la semana,De 2 a 3hs,Singleplayer,Gráficos y estética,Toxicidad en la comunidad,,False
+16-20 años,Masculino,De 4 a 9 años,Consola,RPG,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Femenino,De 10 a 14 años,Consola,RPG,Varias veces a la semana,De 0 a 1hs,Singleplayer,Gráficos y estética,Falta de actualización,,False
+11-15 años,Femenino,De 15 a 19 años,Móvil,FPS,Diariamente,De 0 a 1hs,Singleplayer,Jugar con amigos,"Problemas técnicos (bug, lag)",,False
+16-20 años,Femenino,De 0 a 4 años,Consola,FPS,Una vez a la semana,De 2 a 3hs,Multiplayer,Historia,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 10 a 14 años,Consola,Deportes,Una vez a la semana,De 0 a 1hs,Multiplayer,Comunidad,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 4 a 9 años,Consola,RPG,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 4 a 9 años,Consola,RPG,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,Falta de actualización,,False
+21-25 años,Femenino,De 15 a 19 años,Móvil,Estrategia,Una vez a la semana,De 0 a 1hs,Multiplayer,Competitividad,Falta de actualización,,False
+21-25 años,Masculino,De 10 a 14 años,PC,FPS,Diariamente,De 2 a 3hs,Singleplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+21-25 años,Prefiero no decirlo,De 0 a 4 años,Consola,Acción/Aventura,Diariamente,De 0 a 1hs,Singleplayer,Historia,Cambio de intereses,,False
+16-20 años,Masculino,De 4 a 9 años,Consola,RPG,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+11-15 años,Masculino,De 0 a 4 años,Móvil,Deportes,Una vez a la semana,De 4 a 5hs,Multiplayer,Historia,Falta de actualización,,False
+21-25 años,Femenino,De 15 a 19 años,Consola,Deportes,Diariamente,De 0 a 1hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 4 a 9 años,Consola,RPG,Varias veces a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+21-25 años,Masculino,De 15 a 19 años,PC,Estrategia,Varias veces a la semana,De 0 a 1hs,Multiplayer,Historia,,Depende del fin de semana,True
+11-15 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Diariamente,De 4 a 5hs,Singleplayer,Competitividad,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 15 a 19 años,PC,Estrategia,Diariamente,De 4 a 5hs,Singleplayer,Historia,,Depende del fin de semana,True
+21-25 años,Masculino,De 4 a 9 años,PC,Estrategia,Una vez a la semana,De 2 a 3hs,Multiplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Masculino,De 4 a 9 años,PC,Acción/Aventura,Una vez a la semana,De 0 a 1hs,Singleplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 10 a 14 años,PC,RPG,Una vez a la semana,De 2 a 3hs,Multiplayer,Gráficos y estética,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 10 a 14 años,PC,Estrategia,Una vez a la semana,De 0 a 1hs,Singleplayer,Competitividad,,Depende del fin de semana,True
+26-30 años,Masculino,De 10 a 14 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 15 a 19 años,PC,Acción/Aventura,Diariamente,De 2 a 3hs,Multiplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+26-30 años,Masculino,De 4 a 9 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Historia,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Femenino,De 0 a 4 años,Móvil,RPG,Varias veces a la semana,De 2 a 3hs,Singleplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Femenino,De 0 a 4 años,Móvil,RPG,Varias veces a la semana,De 2 a 3hs,Singleplayer,Historia,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Masculino,De 4 a 9 años,PC,Estrategia,Una vez a la semana,De 0 a 1hs,Singleplayer,Personalización,,Depende del fin de semana,True
+Más de 30 años,Femenino,De 15 a 19 años,Móvil,Acción/Aventura,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,,Depende del fin de semana,True
+26-30 años,Masculino,De 4 a 9 años,Consola,Acción/Aventura,Diariamente,De 0 a 1hs,Singleplayer,Jugar con amigos,,"Sí, dedico más tiempo a los videojuegos",True
+Más de 30 años,Masculino,Más de 24 años,PC,Estrategia,Diariamente,De 0 a 1hs,Singleplayer,Competitividad,,"Sí, dedico más tiempo a los videojuegos",True
+Más de 30 años,Masculino,Más de 24 años,PC,RPG,Diariamente,De 2 a 3hs,Multiplayer,Comunidad,,Depende del fin de semana,True
+16-20 años,Masculino,De 4 a 9 años,Móvil,Acción/Aventura,Diariamente,De 0 a 1hs,Multiplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 4 a 9 años,PC,Estrategia,Varias veces a la semana,De 2 a 3hs,Multiplayer,Historia,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Femenino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 0 a 1hs,Singleplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 4 a 9 años,PC,FPS,Varias veces a la semana,De 0 a 1hs,Singleplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Femenino,De 10 a 14 años,Móvil,Estrategia,Varias veces a la semana,De 2 a 3hs,Multiplayer,Comunidad,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Femenino,De 10 a 14 años,Consola,FPS,Diariamente,De 4 a 5hs,Multiplayer,Competitividad,,Depende del fin de semana,True
+16-20 años,Femenino,De 4 a 9 años,Móvil,Estrategia,Varias veces a la semana,De 0 a 1hs,Singleplayer,Competitividad,,Depende del fin de semana,True
+11-15 años,Femenino,De 4 a 9 años,PC,Acción/Aventura,Diariamente,De 2 a 3hs,Singleplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 15 a 19 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Singleplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 4 a 9 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Singleplayer,Historia,,Depende del fin de semana,True
+26-30 años,Masculino,Más de 24 años,PC,FPS,Diariamente,De 4 a 5hs,Multiplayer,Competitividad,,Depende del fin de semana,True
+21-25 años,Masculino,De 15 a 19 años,PC,RPG,Varias veces a la semana,De 2 a 3hs,Multiplayer,Competitividad,,Depende del fin de semana,True
+21-25 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Diariamente,De 0 a 1hs,Multiplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 4 a 9 años,PC,FPS,Varias veces a la semana,De 0 a 1hs,Multiplayer,Actualización y contenido nuevo,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 20 a 24 años,PC,RPG,Varias veces a la semana,De 2 a 3hs,Multiplayer,Historia,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 10 a 14 años,Consola,FPS,Diariamente,De 4 a 5hs,Multiplayer,Competitividad,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Singleplayer,Competitividad,,Depende del fin de semana,True
+16-20 años,Masculino,De 10 a 14 años,Consola,RPG,Varias veces a la semana,De 4 a 5hs,Singleplayer,Competitividad,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 10 a 14 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,,"Sí, dedico más tiempo a los videojuegos",True
+26-30 años,Masculino,De 15 a 19 años,PC,RPG,Varias veces a la semana,De 2 a 3hs,Singleplayer,Gráficos y estética,,Depende del fin de semana,True
+21-25 años,Femenino,De 10 a 14 años,Consola,FPS,Diariamente,De 4 a 5hs,Multiplayer,Competitividad,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Singleplayer,Comunidad,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 10 a 14 años,PC,Deportes,Varias veces a la semana,De 2 a 3hs,Multiplayer,Comunidad,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 4 a 9 años,PC,Estrategia,Varias veces a la semana,De 2 a 3hs,Multiplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 15 a 19 años,Consola,RPG,Varias veces a la semana,De 2 a 3hs,Singleplayer,Historia,,Depende del fin de semana,True
+21-25 años,Masculino,De 15 a 19 años,PC,Otros,Diariamente,Más de 5hs,Multiplayer,Competitividad,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 10 a 14 años,PC,Otros,Diariamente,De 2 a 3hs,Multiplayer,Historia,,Depende del fin de semana,True
+Más de 30 años,Femenino,De 10 a 14 años,Móvil,Otros,Varias veces a la semana,De 2 a 3hs,Multiplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 10 a 14 años,PC,Estrategia,Varias veces a la semana,De 2 a 3hs,Singleplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Femenino,De 10 a 14 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Singleplayer,Gráficos y estética,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 10 a 14 años,PC,Deportes,Diariamente,De 2 a 3hs,Singleplayer,Competitividad,,Depende del fin de semana,True
+10 años o menos,Femenino,De 0 a 4 años,PC,Acción/Aventura,Diariamente,De 0 a 1hs,Singleplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+11-15 años,Masculino,De 0 a 4 años,Consola,RPG,Diariamente,De 0 a 1hs,Singleplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+11-15 años,Masculino,De 4 a 9 años,Consola,RPG,Varias veces a la semana,De 2 a 3hs,Multiplayer,Historia,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 10 a 14 años,PC,Otros,Varias veces a la semana,De 2 a 3hs,Singleplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+11-15 años,Masculino,De 4 a 9 años,Consola,RPG,Varias veces a la semana,De 2 a 3hs,Multiplayer,Historia,,"No, dedico más tiempo a otras actividades",True
+Más de 30 años,Prefiero no decirlo,Más de 24 años,Móvil,Deportes,Raramente,Más de 5hs,Multiplayer,Personalización,,Depende del fin de semana,True
+16-20 años,Prefiero no decirlo,De 10 a 14 años,Móvil,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,,Depende del fin de semana,True
+11-15 años,Masculino,De 0 a 4 años,Consola,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,,"Sí, dedico más tiempo a los videojuegos",True
+Más de 30 años,Masculino,Más de 24 años,PC,FPS,Diariamente,Más de 5hs,Multiplayer,Competitividad,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Prefiero no decirlo,De 15 a 19 años,Todas,Estrategia,Varias veces al mes,Más de 5hs,Multiplayer,Comunidad,,Depende del fin de semana,True
+21-25 años,Masculino,De 0 a 4 años,PC,RPG,Varias veces a la semana,De 0 a 1hs,Multiplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Masculino,De 10 a 14 años,PC,RPG,Varias veces a la semana,De 2 a 3hs,Singleplayer,Historia,,"Sí, dedico más tiempo a los videojuegos",True
+10 años o menos,Masculino,De 10 a 14 años,Móvil,Estrategia,Diariamente,De 0 a 1hs,Multiplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+16-20 años,Masculino,De 0 a 4 años,PC,FPS,Una vez a la semana,De 4 a 5hs,Singleplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+Más de 30 años,Femenino,De 15 a 19 años,Móvil,Acción/Aventura,Diariamente,De 2 a 3hs,Singleplayer,Comunidad,,"No, dedico más tiempo a otras actividades",True
+Más de 30 años,Masculino,De 20 a 24 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Multiplayer,Competitividad,,Depende del fin de semana,True
+10 años o menos,Prefiero no decirlo,De 0 a 4 años,Consola,RPG,Raramente,De 0 a 1hs,Singleplayer,Competitividad,,Depende del fin de semana,True
+10 años o menos,Prefiero no decirlo,De 0 a 4 años,Consola,Acción/Aventura,Diariamente,Más de 5hs,Multiplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+11-15 años,Masculino,De 4 a 9 años,Móvil,Estrategia,Diariamente,Más de 5hs,Multiplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+26-30 años,Masculino,De 10 a 14 años,Consola,Estrategia,Varias veces a la semana,De 0 a 1hs,Singleplayer,Historia,,Depende del fin de semana,True
+11-15 años,Masculino,De 4 a 9 años,Móvil,Estrategia,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,,Depende del fin de semana,True
+26-30 años,Masculino,De 4 a 9 años,Consola,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Singleplayer,Competitividad,,Depende del fin de semana,True
+21-25 años,Masculino,De 15 a 19 años,PC,RPG,Una vez a la semana,Más de 5hs,Singleplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Femenino,De 0 a 4 años,Móvil,Otros,Diariamente,De 2 a 3hs,Singleplayer,Actualización y contenido nuevo,,"No, dedico más tiempo a otras actividades",True
+10 años o menos,Femenino,De 0 a 4 años,Móvil,Acción/Aventura,Diariamente,Más de 5hs,Singleplayer,Historia,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 4 a 9 años,Consola,Acción/Aventura,Diariamente,Más de 5hs,Singleplayer,Competitividad,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 10 a 14 años,PC,RPG,Varias veces a la semana,De 2 a 3hs,Multiplayer,Competitividad,,Depende del fin de semana,True
+16-20 años,Masculino,De 4 a 9 años,Móvil,Deportes,Varias veces a la semana,De 2 a 3hs,Multiplayer,Competitividad,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Femenino,De 15 a 19 años,PC,RPG,Varias veces a la semana,De 4 a 5hs,Multiplayer,Jugar con amigos,,"Sí, dedico más tiempo a los videojuegos",True
+11-15 años,Masculino,De 0 a 4 años,PC,Acción/Aventura,Una vez a la semana,De 2 a 3hs,Singleplayer,Gráficos y estética,,Depende del fin de semana,True
+26-30 años,Masculino,De 10 a 14 años,Consola,RPG,Una vez a la semana,De 2 a 3hs,Multiplayer,Competitividad,,"Sí, dedico más tiempo a los videojuegos",True
+Más de 30 años,Femenino,De 15 a 19 años,Consola,Estrategia,Varias veces a la semana,De 4 a 5hs,Singleplayer,Comunidad,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Femenino,De 4 a 9 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Comunidad,,"No, dedico más tiempo a otras actividades",True
+26-30 años,Femenino,De 15 a 19 años,Móvil,Estrategia,Raramente,De 0 a 1hs,Singleplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 15 a 19 años,PC,RPG,Varias veces a la semana,De 4 a 5hs,Multiplayer,Competitividad,Falta de actualización,,False
+21-25 años,Masculino,De 10 a 14 años,PC,Estrategia,Diariamente,De 2 a 3hs,Singleplayer,Jugar con amigos,Toxicidad en la comunidad,,False
+26-30 años,Femenino,De 20 a 24 años,PC,Otros,Varias veces a la semana,De 2 a 3hs,Singleplayer,Personalización,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 15 a 19 años,PC,Acción/Aventura,Diariamente,Más de 5hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Raramente,De 0 a 1hs,Multiplayer,Competitividad,Toxicidad en la comunidad,,False
+21-25 años,Masculino,De 10 a 14 años,PC,FPS,Raramente,De 2 a 3hs,Multiplayer,Comunidad,Cambio de intereses,,False
+21-25 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Una vez a la semana,De 2 a 3hs,Multiplayer,Historia,"Problemas técnicos (bug, lag)",,False
+21-25 años,Masculino,De 15 a 19 años,PC,RPG,Varias veces a la semana,De 2 a 3hs,Singleplayer,Historia,Toxicidad en la comunidad,,False
+21-25 años,Masculino,De 15 a 19 años,PC,RPG,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 15 a 19 años,PC,Acción/Aventura,Varias veces a la semana,De 0 a 1hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 0 a 4 años,PC,Estrategia,Raramente,De 0 a 1hs,Singleplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 0 a 4 años,PC,Deportes,Raramente,De 0 a 1hs,Singleplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Femenino,De 15 a 19 años,PC,RPG,Varias veces a la semana,De 0 a 1hs,Singleplayer,Personalización,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 10 a 14 años,Consola,RPG,Diariamente,De 2 a 3hs,Singleplayer,Historia,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 10 a 14 años,PC,RPG,Diariamente,De 4 a 5hs,Multiplayer,Personalización,Cambio de intereses,,False
+16-20 años,Femenino,De 15 a 19 años,Móvil,Deportes,Una vez a la semana,Más de 5hs,Singleplayer,Jugar con amigos,Falta de actualización,,False
+16-20 años,Femenino,De 0 a 4 años,Móvil,Estrategia,Una vez a la semana,De 0 a 1hs,Singleplayer,Personalización,Juego repetitivo y aburrido,,False
+11-15 años,Femenino,De 0 a 4 años,Móvil,Estrategia,Raramente,De 0 a 1hs,Multiplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 15 a 19 años,Móvil,FPS,Varias veces a la semana,De 4 a 5hs,Multiplayer,Competitividad,Dificultad excesiva,,False
+26-30 años,Masculino,De 10 a 14 años,PC,Deportes,Raramente,De 0 a 1hs,Singleplayer,Jugar con amigos,Dificultad excesiva,,False
+16-20 años,Femenino,De 15 a 19 años,Móvil,Estrategia,Raramente,De 0 a 1hs,Multiplayer,Comunidad,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 15 a 19 años,PC,RPG,Diariamente,De 4 a 5hs,Multiplayer,Comunidad,Cambio de intereses,,False
+26-30 años,Femenino,De 0 a 4 años,Ninguno,Otros,Raramente,De 0 a 1hs,Singleplayer,Jugar con amigos,Cambio de intereses,,False
+26-30 años,Masculino,De 10 a 14 años,PC,Deportes,Raramente,De 0 a 1hs,Multiplayer,Jugar con amigos,"Problemas técnicos (bug, lag)",,False
+26-30 años,Femenino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 2 a 3hs,Multiplayer,Gráficos y estética,Cambio de intereses,,False
+26-30 años,Masculino,De 20 a 24 años,Consola,Deportes,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 0 a 4 años,Consola,Deportes,Raramente,De 0 a 1hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+26-30 años,Masculino,De 20 a 24 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 4 a 9 años,PC,FPS,Diariamente,De 0 a 1hs,Multiplayer,Competitividad,Cambio de intereses,,False
+26-30 años,Masculino,De 10 a 14 años,PC,FPS,Raramente,De 0 a 1hs,Multiplayer,Historia,Juego repetitivo y aburrido,,False
+26-30 años,Femenino,De 4 a 9 años,Consola,RPG,Raramente,De 0 a 1hs,Multiplayer,Actualización y contenido nuevo,Cambio de intereses,,False
+21-25 años,Femenino,De 0 a 4 años,Móvil,RPG,Raramente,De 0 a 1hs,Singleplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 20 a 24 años,PC,Estrategia,Varias veces a la semana,De 2 a 3hs,Singleplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+26-30 años,Masculino,Más de 24 años,PC,RPG,Diariamente,Más de 5hs,Singleplayer,Historia,Cambio de intereses,,False
+21-25 años,Masculino,De 15 a 19 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+Más de 30 años,Masculino,De 4 a 9 años,PC,RPG,Una vez a la semana,De 0 a 1hs,Multiplayer,Historia,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 10 a 14 años,Móvil,Estrategia,Raramente,De 0 a 1hs,Singleplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 15 a 19 años,PC,RPG,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+26-30 años,Masculino,Más de 24 años,Consola,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 0 a 4 años,Móvil,FPS,Raramente,De 0 a 1hs,Singleplayer,Jugar con amigos,Falta de actualización,,False
+21-25 años,Masculino,De 0 a 4 años,Consola,Acción/Aventura,Varias veces al mes,De 0 a 1hs,Multiplayer,Historia,Toxicidad en la comunidad,,False
+16-20 años,Masculino,De 10 a 14 años,PC,Deportes,Una vez a la semana,De 2 a 3hs,Multiplayer,Competitividad,Dificultad excesiva,,False
+16-20 años,Masculino,De 4 a 9 años,PC,Estrategia,Raramente,De 0 a 1hs,Multiplayer,Competitividad,Toxicidad en la comunidad,,False
+Más de 30 años,Masculino,Más de 24 años,Consola,Deportes,Raramente,De 0 a 1hs,Singleplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 10 a 14 años,Consola,Acción/Aventura,Una vez a la semana,De 0 a 1hs,Singleplayer,Historia,Dificultad excesiva,,False
+21-25 años,Masculino,De 10 a 14 años,PC,Otros,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Cambio de intereses,,False
+Más de 30 años,Masculino,Más de 24 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Cambio de intereses,,False
+21-25 años,Prefiero no decirlo,De 10 a 14 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+Más de 30 años,Masculino,Más de 24 años,PC,Otros,Una vez a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+26-30 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+Más de 30 años,Masculino,De 10 a 14 años,PC,Estrategia,Varias veces al mes,De 2 a 3hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+Más de 30 años,Masculino,De 10 a 14 años,PC,RPG,Diariamente,De 4 a 5hs,Singleplayer,Jugar con amigos,Cambio de intereses,,False
+16-20 años,Masculino,De 0 a 4 años,Consola,Acción/Aventura,Diariamente,De 2 a 3hs,Multiplayer,Jugar con amigos,Toxicidad en la comunidad,,False
+21-25 años,Masculino,De 10 a 14 años,PC,FPS,Diariamente,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+21-25 años,Masculino,De 4 a 9 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Falta de actualización,,False
+16-20 años,Masculino,De 4 a 9 años,PC,Acción/Aventura,Diariamente,De 2 a 3hs,Singleplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+26-30 años,Masculino,De 4 a 9 años,Consola,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Singleplayer,Gráficos y estética,Cambio de intereses,,False
+21-25 años,Masculino,De 4 a 9 años,Consola,FPS,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+26-30 años,Masculino,De 10 a 14 años,PC,RPG,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Falta de actualización,,False
+11-15 años,Masculino,De 0 a 4 años,PC,FPS,Diariamente,De 4 a 5hs,Multiplayer,Competitividad,Falta de actualización,,False
+21-25 años,Masculino,De 10 a 14 años,Móvil,Estrategia,Diariamente,De 0 a 1hs,Singleplayer,Actualización y contenido nuevo,Juego repetitivo y aburrido,,False
+Más de 30 años,Masculino,De 10 a 14 años,PC,RPG,Diariamente,Más de 5hs,Multiplayer,Comunidad,Falta de actualización,,False
+26-30 años,Masculino,De 15 a 19 años,Consola,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Singleplayer,Personalización,Falta de actualización,,False
+21-25 años,Masculino,De 10 a 14 años,PC,FPS,Diariamente,Más de 5hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 0 a 4 años,Consola,Deportes,Una vez a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 0 a 4 años,Consola,Deportes,Varias veces a la semana,De 2 a 3hs,Singleplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 4 a 9 años,PC,FPS,Diariamente,Más de 5hs,Multiplayer,Jugar con amigos,"Problemas técnicos (bug, lag)",,False
+26-30 años,Masculino,De 10 a 14 años,Consola,FPS,Diariamente,Más de 5hs,Multiplayer,Comunidad,"Problemas técnicos (bug, lag)",,False
+26-30 años,Masculino,De 4 a 9 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Singleplayer,Gráficos y estética,Falta de actualización,,False
+21-25 años,Masculino,De 0 a 4 años,Móvil,Estrategia,Diariamente,De 0 a 1hs,Singleplayer,Comunidad,Cambio de intereses,,False
+Más de 30 años,Prefiero no decirlo,De 20 a 24 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Gráficos y estética,Falta de actualización,,False
+Más de 30 años,Masculino,De 20 a 24 años,PC,RPG,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Falta de actualización,,False
+21-25 años,Masculino,De 4 a 9 años,Consola,Estrategia,Una vez a la semana,De 4 a 5hs,Singleplayer,Historia,Toxicidad en la comunidad,,False
+16-20 años,Masculino,De 10 a 14 años,Consola,Acción/Aventura,Diariamente,De 2 a 3hs,Multiplayer,Jugar con amigos,Dificultad excesiva,,False
+26-30 años,Masculino,De 20 a 24 años,PC,RPG,Una vez a la semana,De 4 a 5hs,Multiplayer,Gráficos y estética,Toxicidad en la comunidad,,False
+16-20 años,Masculino,De 10 a 14 años,Consola,RPG,Varias veces a la semana,De 2 a 3hs,Singleplayer,Jugar con amigos,"Problemas técnicos (bug, lag)",,False
+26-30 años,Masculino,De 10 a 14 años,Consola,Estrategia,Una vez a la semana,Más de 5hs,Singleplayer,Historia,"Problemas técnicos (bug, lag)",,False
+26-30 años,Masculino,De 15 a 19 años,Móvil,FPS,Diariamente,De 2 a 3hs,Multiplayer,Gráficos y estética,Falta de actualización,,False
+21-25 años,Masculino,De 10 a 14 años,Consola,Acción/Aventura,Varias veces a la semana,De 0 a 1hs,Multiplayer,Actualización y contenido nuevo,Falta de actualización,,False
+21-25 años,Masculino,De 10 a 14 años,Consola,RPG,Diariamente,Más de 5hs,Multiplayer,Comunidad,Falta de actualización,,False
+11-15 años,Masculino,De 0 a 4 años,Consola,Acción/Aventura,Diariamente,De 0 a 1hs,Multiplayer,Gráficos y estética,Falta de actualización,,False
+26-30 años,Prefiero no decirlo,Más de 24 años,PC,FPS,Diariamente,Más de 5hs,Multiplayer,Competitividad,Cambio de intereses,,False
+26-30 años,Masculino,De 4 a 9 años,Consola,Acción/Aventura,Diariamente,De 0 a 1hs,Multiplayer,Gráficos y estética,"Problemas técnicos (bug, lag)",,False
+21-25 años,Masculino,De 15 a 19 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Historia,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Una vez a la semana,De 2 a 3hs,Singleplayer,Historia,,Depende del fin de semana,True
+21-25 años,Masculino,De 15 a 19 años,PC,Acción/Aventura,Diariamente,De 2 a 3hs,Multiplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Varias veces a la semana,De 2 a 3hs,Singleplayer,Historia,,Depende del fin de semana,True
+21-25 años,Masculino,De 15 a 19 años,PC,FPS,Diariamente,De 4 a 5hs,Multiplayer,Historia,,Depende del fin de semana,True
+21-25 años,Masculino,De 15 a 19 años,PC,RPG,Diariamente,De 2 a 3hs,Singleplayer,Historia,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 10 a 14 años,Consola,Acción/Aventura,Raramente,De 0 a 1hs,Singleplayer,Historia,,Depende del fin de semana,True
+10 años o menos,Femenino,De 0 a 4 años,PC,Acción/Aventura,Diariamente,De 0 a 1hs,Singleplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+16-20 años,Prefiero no decirlo,De 0 a 4 años,Consola,Estrategia,Raramente,De 2 a 3hs,Singleplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+10 años o menos,Femenino,De 0 a 4 años,Consola,Deportes,Una vez a la semana,De 2 a 3hs,Multiplayer,Historia,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Prefiero no decirlo,Más de 24 años,Consola,Deportes,Varias veces al mes,De 2 a 3hs,Singleplayer,Actualización y contenido nuevo,,"No, dedico más tiempo a otras actividades",True
+26-30 años,Prefiero no decirlo,De 4 a 9 años,PC,Estrategia,Una vez a la semana,De 2 a 3hs,Multiplayer,Personalización,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Femenino,De 20 a 24 años,Móvil,Estrategia,Una vez a la semana,De 4 a 5hs,Singleplayer,Historia,,"Sí, dedico más tiempo a los videojuegos",True
+26-30 años,Prefiero no decirlo,De 15 a 19 años,Consola,Deportes,Varias veces al mes,De 4 a 5hs,Singleplayer,Historia,,"Sí, dedico más tiempo a los videojuegos",True
+16-20 años,Femenino,De 10 a 14 años,Consola,Estrategia,Varias veces al mes,De 4 a 5hs,Singleplayer,Actualización y contenido nuevo,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 4 a 9 años,Móvil,Estrategia,Una vez a la semana,De 0 a 1hs,Multiplayer,Actualización y contenido nuevo,,Depende del fin de semana,True
+26-30 años,Femenino,De 0 a 4 años,PC,Deportes,Una vez a la semana,De 2 a 3hs,Singleplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Prefiero no decirlo,De 20 a 24 años,Móvil,Deportes,Una vez a la semana,De 4 a 5hs,Singleplayer,Competitividad,,Depende del fin de semana,True
+Más de 30 años,Femenino,De 4 a 9 años,Móvil,Estrategia,Varias veces al mes,De 2 a 3hs,Singleplayer,Actualización y contenido nuevo,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 4 a 9 años,PC,Deportes,Raramente,De 2 a 3hs,Singleplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Prefiero no decirlo,De 10 a 14 años,Móvil,Deportes,Raramente,De 4 a 5hs,Singleplayer,Historia,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Prefiero no decirlo,De 0 a 4 años,Móvil,Estrategia,Varias veces a la semana,De 0 a 1hs,Singleplayer,Personalización,,Depende del fin de semana,True
+16-20 años,Prefiero no decirlo,De 20 a 24 años,PC,Deportes,Una vez a la semana,De 2 a 3hs,Singleplayer,Comunidad,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 0 a 4 años,Consola,Estrategia,Raramente,De 0 a 1hs,Singleplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Femenino,De 20 a 24 años,Móvil,Acción/Aventura,Varias veces a la semana,De 0 a 1hs,Singleplayer,Actualización y contenido nuevo,,"No, dedico más tiempo a otras actividades",True
+Más de 30 años,Femenino,De 15 a 19 años,Móvil,Acción/Aventura,Raramente,De 4 a 5hs,Multiplayer,Gráficos y estética,,"No, dedico más tiempo a otras actividades",True
+Más de 30 años,Prefiero no decirlo,De 0 a 4 años,PC,Estrategia,Varias veces a la semana,De 0 a 1hs,Singleplayer,Personalización,,"No, dedico más tiempo a otras actividades",True
+10 años o menos,Femenino,De 0 a 4 años,Consola,Estrategia,Raramente,De 4 a 5hs,Multiplayer,Personalización,,"Sí, dedico más tiempo a los videojuegos",True
+16-20 años,Masculino,De 4 a 9 años,PC,Acción/Aventura,Una vez a la semana,De 4 a 5hs,Singleplayer,Actualización y contenido nuevo,,"No, dedico más tiempo a otras actividades",True
+11-15 años,Prefiero no decirlo,De 15 a 19 años,Consola,Acción/Aventura,Varias veces al mes,De 4 a 5hs,Multiplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Prefiero no decirlo,De 20 a 24 años,PC,Estrategia,Raramente,De 4 a 5hs,Multiplayer,Personalización,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Prefiero no decirlo,De 15 a 19 años,Móvil,Estrategia,Varias veces a la semana,De 4 a 5hs,Multiplayer,Historia,,"Sí, dedico más tiempo a los videojuegos",True
+11-15 años,Prefiero no decirlo,De 4 a 9 años,PC,Estrategia,Raramente,De 4 a 5hs,Singleplayer,Gráficos y estética,,"No, dedico más tiempo a otras actividades",True
+10 años o menos,Masculino,De 4 a 9 años,Móvil,Deportes,Raramente,De 0 a 1hs,Multiplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+10 años o menos,Masculino,De 20 a 24 años,Móvil,Estrategia,Varias veces a la semana,De 0 a 1hs,Singleplayer,Historia,,"Sí, dedico más tiempo a los videojuegos",True
+16-20 años,Prefiero no decirlo,De 20 a 24 años,Consola,Acción/Aventura,Una vez a la semana,De 4 a 5hs,Multiplayer,Historia,,Depende del fin de semana,True
+10 años o menos,Prefiero no decirlo,De 15 a 19 años,PC,Deportes,Varias veces a la semana,De 4 a 5hs,Singleplayer,Jugar con amigos,,Depende del fin de semana,True
+26-30 años,Femenino,De 4 a 9 años,Consola,RPG,Diariamente,De 4 a 5hs,Multiplayer,Actualización y contenido nuevo,,"Sí, dedico más tiempo a los videojuegos",True
+26-30 años,Femenino,De 20 a 24 años,Móvil,Deportes,Una vez a la semana,De 4 a 5hs,Multiplayer,Personalización,,"Sí, dedico más tiempo a los videojuegos",True
+Más de 30 años,Femenino,De 0 a 4 años,Consola,FPS,Una vez a la semana,De 0 a 1hs,Multiplayer,Comunidad,,"Sí, dedico más tiempo a los videojuegos",True
+26-30 años,Femenino,De 4 a 9 años,Consola,Deportes,Varias veces a la semana,De 4 a 5hs,Singleplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+10 años o menos,Masculino,Más de 24 años,Consola,RPG,Varias veces a la semana,De 0 a 1hs,Multiplayer,Comunidad,,"Sí, dedico más tiempo a los videojuegos",True
+16-20 años,Femenino,De 4 a 9 años,Móvil,FPS,Diariamente,Más de 5hs,Multiplayer,Historia,,"Sí, dedico más tiempo a los videojuegos",True
+Más de 30 años,Prefiero no decirlo,De 0 a 4 años,Consola,FPS,Raramente,De 2 a 3hs,Singleplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+11-15 años,Femenino,De 4 a 9 años,PC,Estrategia,Varias veces a la semana,De 4 a 5hs,Multiplayer,Comunidad,,Depende del fin de semana,True
+21-25 años,Masculino,De 4 a 9 años,Móvil,Deportes,Raramente,De 4 a 5hs,Singleplayer,Comunidad,,Depende del fin de semana,True
+Más de 30 años,Prefiero no decirlo,Más de 24 años,Consola,Acción/Aventura,Diariamente,De 4 a 5hs,Singleplayer,Comunidad,,"Sí, dedico más tiempo a los videojuegos",True
+16-20 años,Masculino,De 10 a 14 años,Móvil,FPS,Varias veces al mes,De 2 a 3hs,Multiplayer,Gráficos y estética,,Depende del fin de semana,True
+26-30 años,Femenino,De 15 a 19 años,Móvil,Estrategia,Varias veces a la semana,De 4 a 5hs,Singleplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+Más de 30 años,Prefiero no decirlo,De 15 a 19 años,PC,Estrategia,Varias veces a la semana,De 0 a 1hs,Multiplayer,Historia,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Femenino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 0 a 1hs,Multiplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 4 a 9 años,Consola,Acción/Aventura,Varias veces al mes,De 0 a 1hs,Multiplayer,Gráficos y estética,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Femenino,De 10 a 14 años,Móvil,Acción/Aventura,Varias veces a la semana,De 0 a 1hs,Multiplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Femenino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 0 a 1hs,Multiplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Femenino,De 10 a 14 años,Móvil,FPS,Varias veces a la semana,De 0 a 1hs,Multiplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 0 a 1hs,Multiplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+11-15 años,Femenino,De 10 a 14 años,PC,Acción/Aventura,Una vez a la semana,De 0 a 1hs,Multiplayer,Historia,,Depende del fin de semana,True
+Más de 30 años,Femenino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 0 a 1hs,Multiplayer,Gráficos y estética,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 4 a 9 años,PC,FPS,Raramente,De 0 a 1hs,Multiplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+Más de 30 años,Femenino,De 20 a 24 años,Todas,Estrategia,Raramente,De 0 a 1hs,Singleplayer,Gráficos y estética,,"No, dedico más tiempo a otras actividades",True
+26-30 años,Masculino,De 4 a 9 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+Más de 30 años,Femenino,De 0 a 4 años,Móvil,Estrategia,Varias veces al mes,De 0 a 1hs,Multiplayer,Competitividad,,Depende del fin de semana,True
+Más de 30 años,Masculino,De 15 a 19 años,Consola,Deportes,Una vez a la semana,De 2 a 3hs,Singleplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+Más de 30 años,Masculino,De 15 a 19 años,Consola,FPS,Raramente,De 0 a 1hs,Singleplayer,Historia,,Depende del fin de semana,True
+Más de 30 años,Masculino,De 15 a 19 años,Móvil,Acción/Aventura,Varias veces a la semana,De 0 a 1hs,Singleplayer,Historia,,"No, dedico más tiempo a otras actividades",True
+Más de 30 años,Masculino,De 0 a 4 años,Consola,Estrategia,Raramente,De 0 a 1hs,Singleplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+11-15 años,Femenino,De 10 a 14 años,Consola,Acción/Aventura,Raramente,De 2 a 3hs,Multiplayer,Jugar con amigos,,Depende del fin de semana,True
+16-20 años,Femenino,De 0 a 4 años,Móvil,Estrategia,Raramente,De 0 a 1hs,Singleplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 15 a 19 años,PC,Acción/Aventura,Diariamente,De 2 a 3hs,Multiplayer,Historia,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Masculino,De 10 a 14 años,Consola,Deportes,Varias veces a la semana,De 2 a 3hs,Multiplayer,Historia,,Depende del fin de semana,True
+Más de 30 años,Femenino,De 0 a 4 años,Consola,Acción/Aventura,Raramente,De 0 a 1hs,Singleplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+26-30 años,Femenino,De 20 a 24 años,Móvil,RPG,Diariamente,De 2 a 3hs,Singleplayer,Historia,,Depende del fin de semana,True
+Más de 30 años,Masculino,De 20 a 24 años,Consola,Estrategia,Raramente,De 2 a 3hs,Multiplayer,Gráficos y estética,,Depende del fin de semana,True
+26-30 años,Femenino,De 0 a 4 años,Móvil,Acción/Aventura,Raramente,De 0 a 1hs,Multiplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+Más de 30 años,Masculino,De 0 a 4 años,PC,Deportes,Raramente,De 0 a 1hs,Multiplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 20 a 24 años,PC,RPG,Diariamente,Más de 5hs,Singleplayer,Competitividad,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 0 a 4 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,,Depende del fin de semana,True
+16-20 años,Femenino,De 4 a 9 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,,Depende del fin de semana,True
+21-25 años,Masculino,De 4 a 9 años,Consola,FPS,Raramente,De 0 a 1hs,Singleplayer,Competitividad,,"No, dedico más tiempo a otras actividades",True
+26-30 años,Masculino,De 10 a 14 años,Móvil,RPG,Varias veces a la semana,De 2 a 3hs,Multiplayer,Comunidad,,Depende del fin de semana,True
+21-25 años,Masculino,De 0 a 4 años,Consola,FPS,Una vez a la semana,De 0 a 1hs,Singleplayer,Comunidad,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 10 a 14 años,Móvil,FPS,Raramente,De 0 a 1hs,Singleplayer,Actualización y contenido nuevo,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Femenino,De 0 a 4 años,PC,Acción/Aventura,Raramente,De 0 a 1hs,Multiplayer,Actualización y contenido nuevo,,"No, dedico más tiempo a otras actividades",True
+Más de 30 años,Masculino,De 0 a 4 años,PC,Deportes,Raramente,De 0 a 1hs,Singleplayer,Gráficos y estética,,"No, dedico más tiempo a otras actividades",True
+11-15 años,Masculino,De 10 a 14 años,Móvil,Estrategia,Varias veces a la semana,De 2 a 3hs,Singleplayer,Comunidad,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Masculino,De 4 a 9 años,PC,Estrategia,Una vez a la semana,De 4 a 5hs,Multiplayer,Gráficos y estética,,"Sí, dedico más tiempo a los videojuegos",True
+21-25 años,Masculino,De 15 a 19 años,Consola,Estrategia,Raramente,De 2 a 3hs,Multiplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+16-20 años,Femenino,De 0 a 4 años,PC,FPS,Una vez a la semana,De 0 a 1hs,Multiplayer,Actualización y contenido nuevo,,"No, dedico más tiempo a otras actividades",True
+26-30 años,Masculino,De 4 a 9 años,Consola,Estrategia,Una vez a la semana,De 2 a 3hs,Singleplayer,Personalización,,Depende del fin de semana,True
+16-20 años,Masculino,De 4 a 9 años,Consola,FPS,Raramente,De 0 a 1hs,Multiplayer,Jugar con amigos,,"No, dedico más tiempo a otras actividades",True
+21-25 años,Masculino,De 15 a 19 años,PC,Estrategia,Varias veces a la semana,De 2 a 3hs,Multiplayer,Competitividad,Cambio de intereses,,False
+16-20 años,Masculino,De 15 a 19 años,PC,FPS,Diariamente,De 4 a 5hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 15 a 19 años,PC,Acción/Aventura,Diariamente,De 2 a 3hs,Singleplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+16-20 años,Masculino,De 10 a 14 años,PC,RPG,Diariamente,De 4 a 5hs,Multiplayer,Jugar con amigos,Cambio de intereses,,False
+21-25 años,Masculino,De 15 a 19 años,Móvil,Acción/Aventura,Varias veces a la semana,De 0 a 1hs,Singleplayer,Actualización y contenido nuevo,Cambio de intereses,,False
+16-20 años,Prefiero no decirlo,De 15 a 19 años,PC,FPS,Varias veces a la semana,De 4 a 5hs,Multiplayer,Gráficos y estética,Toxicidad en la comunidad,,False
+16-20 años,Masculino,De 10 a 14 años,PC,RPG,Varias veces a la semana,De 2 a 3hs,Multiplayer,Gráficos y estética,Toxicidad en la comunidad,,False
+Más de 30 años,Masculino,Más de 24 años,PC,FPS,Diariamente,De 4 a 5hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+21-25 años,Femenino,De 4 a 9 años,PC,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Jugar con amigos,Dificultad excesiva,,False
+21-25 años,Masculino,De 4 a 9 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Cambio de intereses,,False
+26-30 años,Masculino,De 15 a 19 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Comunidad,Cambio de intereses,,False
+21-25 años,Masculino,De 4 a 9 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 15 a 19 años,Móvil,RPG,Una vez a la semana,De 2 a 3hs,Singleplayer,Gráficos y estética,Falta de actualización,,False
+16-20 años,Masculino,De 15 a 19 años,PC,FPS,Una vez a la semana,De 2 a 3hs,Multiplayer,Historia,"Problemas técnicos (bug, lag)",,False
+21-25 años,Masculino,De 10 a 14 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Jugar con amigos,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 15 a 19 años,Consola,FPS,Una vez a la semana,De 4 a 5hs,Multiplayer,Competitividad,"Problemas técnicos (bug, lag)",,False
+26-30 años,Masculino,De 20 a 24 años,PC,RPG,Diariamente,Más de 5hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False
+Más de 30 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Diariamente,Más de 5hs,Multiplayer,Jugar con amigos,Toxicidad en la comunidad,,False
+16-20 años,Masculino,De 4 a 9 años,Móvil,RPG,Diariamente,Más de 5hs,Multiplayer,Gráficos y estética,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 10 a 14 años,PC,Acción/Aventura,Varias veces a la semana,Más de 5hs,Multiplayer,Historia,Cambio de intereses,,False
+26-30 años,Masculino,De 15 a 19 años,PC,FPS,Diariamente,Más de 5hs,Multiplayer,Jugar con amigos,"Problemas técnicos (bug, lag)",,False
+16-20 años,Masculino,De 4 a 9 años,PC,FPS,Varias veces a la semana,De 2 a 3hs,Multiplayer,Competitividad,Falta de actualización,,False
+21-25 años,Masculino,De 15 a 19 años,PC,FPS,Diariamente,De 2 a 3hs,Multiplayer,Jugar con amigos,Juego repetitivo y aburrido,,False
+21-25 años,Masculino,De 10 a 14 años,PC,Estrategia,Diariamente,De 4 a 5hs,Multiplayer,Gráficos y estética,Toxicidad en la comunidad,,False
+26-30 años,Masculino,De 15 a 19 años,PC,Acción/Aventura,Varias veces a la semana,De 4 a 5hs,Multiplayer,Competitividad,Juego repetitivo y aburrido,,False

@@ -1,0 +1,58 @@
+{
+  "n_total": 558,
+  "n_continuidad_validos": 558,
+  "n_abandono_validos": 388,
+  "calidad_datos": {
+    "frecuencia_normalizados": 45,
+    "modo_juego_normalizados": 45,
+    "registros_desplazados_recuperados": 170
+  },
+  "plataformas": {
+    "PC": 248,
+    "Consola": 174,
+    "Móvil": 132,
+    "Todas": 3,
+    "Ninguno": 1
+  },
+  "modo_juego": {
+    "Multiplayer": 361,
+    "Singleplayer": 197
+  },
+  "frecuencia": {
+    "Diariamente": 168,
+    "Varias veces a la semana": 161,
+    "Una vez a la semana": 107,
+    "Raramente": 87,
+    "Varias veces al mes": 35
+  },
+  "genero": {
+    "Masculino": 386,
+    "Femenino": 134,
+    "Prefiero no decirlo": 38
+  },
+  "rango_edad": {
+    "10 años o menos": 16,
+    "11-15 años": 34,
+    "16-20 años": 159,
+    "21-25 años": 209,
+    "26-30 años": 84,
+    "Más de 30 años": 56
+  },
+  "top_continuidad": {
+    "Competitividad": 163,
+    "Jugar con amigos": 125,
+    "Historia": 87,
+    "Gráficos y estética": 85,
+    "Comunidad": 40,
+    "Actualización y contenido nuevo": 36,
+    "Personalización": 22
+  },
+  "top_abandono": {
+    "Juego repetitivo y aburrido": 122,
+    "Problemas técnicos (bug, lag)": 88,
+    "Cambio de intereses": 80,
+    "Falta de actualización": 45,
+    "Toxicidad en la comunidad": 29,
+    "Dificultad excesiva": 24
+  }
+}

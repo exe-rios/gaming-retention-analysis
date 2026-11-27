@@ -1,0 +1,40 @@
+{
+  "total_registros": 558,
+  "columnas_originales": 10,
+  "columnas_finales": 12,
+  "frecuencia_normalizados": 45,
+  "modo_juego_normalizados": 45,
+  "registros_desplazados_recuperados": 170,
+  "porcentaje_desplazados": 30.47,
+  "motivo_continuidad_validos": 558,
+  "motivo_abandono_validos": 388,
+  "frecuencia_antes": {
+    "Varias veces a la semana": 152,
+    "Diariamente": 144,
+    "Una vez a la semana": 100,
+    "Raramente": 84,
+    "Varias veces al mes": 33,
+    "diariamente": 24,
+    "varias veces a la semana": 9,
+    "una vez a la semana": 7,
+    "raramente": 3,
+    "varias veces al mes": 2
+  },
+  "frecuencia_despues": {
+    "Diariamente": 168,
+    "Varias veces a la semana": 161,
+    "Una vez a la semana": 107,
+    "Raramente": 87,
+    "Varias veces al mes": 35
+  },
+  "modo_juego_antes": {
+    "Multiplayer": 330,
+    "Singleplayer": 183,
+    "multiplayer": 31,
+    "singleplayer": 14
+  },
+  "modo_juego_despues": {
+    "Multiplayer": 361,
+    "Singleplayer": 197
+  }
+}
