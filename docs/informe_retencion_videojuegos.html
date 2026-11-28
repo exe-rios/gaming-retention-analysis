@@ -1,420 +1,905 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <title>Informe de Análisis de Videojuegos - Exequiel Rios</title>
+  <title>Por qué seguimos jugando o abandonamos un videojuego | Informe de Datos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     @page {
       size: A4;
-      margin: 14mm 15mm;
+      margin: 0;
+    }
+
+    :root {
+      --ink: #161615;
+      --ink-muted: #524E49;
+      --paper: #F5F2EB;
+      --paper-dark: #EAE4D8;
+      --white: #FFFFFF;
+      --line: #D8D2C6;
+      --accent: #C83E2B;
+      --teal: #155E75;
+      --teal-soft: #ECFEFF;
+      --accent-soft: #FEF2F0;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-    }
-
-    body {
-      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
-      color: #1e293b;
-      background: #ffffff;
-      font-size: 9.8pt;
-      line-height: 1.5;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
 
-    .cover-banner {
-      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
-      color: #ffffff;
-      padding: 22px 24px;
-      border-radius: 10px;
-      margin-bottom: 16px;
+    body {
+      font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      font-size: 9.7pt;
+      line-height: 1.52;
     }
 
-    .cover-kicker {
-      font-size: 8.5pt;
+    .serif {
+      font-family: 'Fraunces', Georgia, serif;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', Consolas, monospace;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 13mm 15mm 12mm 15mm;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: var(--white);
+      page-break-after: always;
+      break-after: page;
+      overflow: hidden;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    /* Running header & footer */
+    .running-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 7px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+      font-size: 7.4pt;
+      letter-spacing: 0.9px;
       text-transform: uppercase;
-      letter-spacing: 1px;
-      color: #93c5fd;
-      font-weight: 700;
-      margin-bottom: 6px;
+      color: var(--ink-muted);
     }
 
-    .cover-title {
-      font-size: 19pt;
-      font-weight: 800;
-      line-height: 1.18;
-      margin-bottom: 8px;
+    .running-foot {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.6pt;
+      color: var(--ink-muted);
     }
 
-    .cover-sub {
-      font-size: 10pt;
-      color: #e2e8f0;
+    .running-foot a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Page 1 Editorial Masthead */
+    .masthead {
+      border-top: 3px solid var(--ink);
+      border-bottom: 1.5px solid var(--ink);
+      padding: 11px 0 14px 0;
       margin-bottom: 14px;
     }
 
-    .cover-meta {
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.6pt;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .masthead-top span.right {
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    h1.report-title {
+      font-size: 25.5pt;
+      line-height: 1.08;
+      font-weight: 800;
+      letter-spacing: -0.6px;
+      color: var(--ink);
+      margin-bottom: 9px;
+    }
+
+    h1.report-title em {
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .report-deck {
+      font-size: 10.6pt;
+      line-height: 1.44;
+      color: var(--ink-muted);
+      max-width: 95%;
+      margin-bottom: 12px;
+    }
+
+    .byline {
       display: flex;
       flex-wrap: wrap;
       gap: 6px 18px;
-      font-size: 8.5pt;
-      color: #cbd5e1;
-      border-top: 1px solid rgba(255, 255, 255, 0.2);
-      padding-top: 10px;
+      padding-top: 9px;
+      border-top: 1px solid var(--line);
+      font-size: 8.1pt;
+      color: var(--ink-muted);
     }
 
-    .cover-meta strong {
-      color: #ffffff;
+    .byline strong {
+      color: var(--ink);
+      font-weight: 700;
     }
 
-    .kpi-grid {
+    /* Editorial KPI Strip */
+    .kpi-strip {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 10px;
-      margin-bottom: 16px;
+      background: var(--paper);
+      border-top: 1.5px solid var(--ink);
+      border-bottom: 1.5px solid var(--ink);
+      margin-bottom: 12px;
     }
 
-    .kpi-card {
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-top: 3px solid #2563eb;
-      border-radius: 8px;
-      padding: 10px 12px;
+    .kpi-cell {
+      padding: 9px 12px;
     }
 
-    .kpi-card.green { border-top-color: #10b981; }
-    .kpi-card.amber { border-top-color: #f59e0b; }
-    .kpi-card.red   { border-top-color: #ef4444; }
+    .kpi-cell + .kpi-cell {
+      border-left: 1px solid var(--line);
+    }
 
-    .kpi-val {
-      font-size: 15pt;
+    .kpi-num {
+      font-size: 21pt;
+      line-height: 1.05;
       font-weight: 800;
-      color: #0f172a;
-      line-height: 1.1;
+      color: var(--ink);
+      letter-spacing: -0.5px;
     }
 
-    .kpi-label {
-      font-size: 8pt;
-      color: #475569;
-      margin-top: 3px;
-      line-height: 1.25;
+    .kpi-num.accent { color: var(--accent); }
+    .kpi-num.teal { color: var(--teal); }
+
+    .kpi-desc {
+      margin-top: 4px;
+      font-size: 7.9pt;
+      line-height: 1.32;
+      color: var(--ink-muted);
+    }
+
+    /* Section Headings */
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      border-bottom: 1.5px solid var(--ink);
+      padding-bottom: 4px;
+      margin: 12px 0 9px 0;
+    }
+
+    .sec-num {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.8px;
     }
 
     h2 {
-      font-size: 12.2pt;
-      font-weight: 800;
-      color: #0f172a;
-      border-bottom: 2px solid #2563eb;
-      padding-bottom: 4px;
-      margin-top: 16px;
-      margin-bottom: 8px;
-      break-after: avoid;
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 13.5pt;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.2px;
     }
 
     h3 {
       font-size: 10.2pt;
       font-weight: 700;
-      color: #1e3a8a;
-      margin-top: 10px;
-      margin-bottom: 5px;
-      break-after: avoid;
+      color: var(--teal);
+      margin: 10px 0 5px 0;
+      letter-spacing: -0.1px;
     }
 
     p {
-      margin-bottom: 7px;
-      text-align: justify;
+      margin-bottom: 7.5px;
+      color: #262523;
     }
 
-    ul {
-      padding-left: 18px;
-      margin-bottom: 8px;
+    /* Two-column editorial block on page 1 */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 16px;
+      align-items: start;
+      margin-bottom: 6px;
     }
 
-    li {
-      margin-bottom: 3.5px;
+    .aside-box {
+      background: var(--paper);
+      border-left: 3px solid var(--ink);
+      padding: 10px 12px;
+      font-size: 8.7pt;
+      line-height: 1.44;
     }
 
-    .callout {
-      background: #eff6ff;
-      border-left: 4px solid #2563eb;
-      padding: 10px 13px;
-      border-radius: 0 6px 6px 0;
-      margin: 10px 0;
-      font-size: 9.2pt;
-      break-inside: avoid;
-    }
-
-    .callout.warn {
-      background: #fefce8;
-      border-left-color: #d97706;
-    }
-
-    .figure-box {
-      border: 1px solid #e2e8f0;
-      border-radius: 8px;
-      padding: 10px;
-      margin: 10px 0 12px 0;
-      background: #ffffff;
-      text-align: center;
-      break-inside: avoid;
-    }
-
-    .figure-box img {
-      max-width: 100%;
-      max-height: 92mm;
-      height: auto;
-      display: block;
-      margin: 0 auto;
-    }
-
-    .figure-caption {
-      font-size: 8.2pt;
-      color: #475569;
-      margin-top: 6px;
-      text-align: center;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 8px 0 12px 0;
-      font-size: 8.4pt;
-      break-inside: avoid;
-    }
-
-    th {
-      background: #0f172a;
-      color: #ffffff;
+    .aside-title {
+      font-size: 7.5pt;
       font-weight: 700;
-      text-align: left;
-      padding: 6px 7px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
     }
 
-    td {
-      border-bottom: 1px solid #e2e8f0;
-      padding: 5px 7px;
-    }
-
-    tr:nth-child(even) td {
-      background: #f8fafc;
-    }
-
-    .num {
-      text-align: right;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .page-break {
-      page-break-before: always;
-      break-before: page;
-    }
-
-    .footer-note {
-      margin-top: 14px;
-      padding-top: 8px;
-      border-top: 1px solid #cbd5e1;
-      font-size: 8.2pt;
-      color: #64748b;
+    .aside-list {
+      list-style: none;
       display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
+      flex-direction: column;
       gap: 6px;
     }
 
-    a {
-      color: #1d4ed8;
+    .aside-list li strong {
+      color: var(--ink);
+    }
+
+    /* Cleaning findings cards */
+    .findings-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    .finding-card {
+      border: 1px solid var(--line);
+      border-top: 2.5px solid var(--ink);
+      background: #FCFBF9;
+      padding: 10px 12px;
+      border-radius: 2px;
+    }
+
+    .finding-card.highlight {
+      border-top-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .finding-kicker {
+      font-size: 7.4pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .finding-title {
+      font-size: 10pt;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 5px;
+    }
+
+    .finding-card p {
+      font-size: 8.7pt;
+      line-height: 1.45;
+      margin-bottom: 0;
+    }
+
+    /* Editorial Figure Plates */
+    .figure-plate {
+      margin: 8px 0 12px 0;
+      border-top: 1.5px solid var(--ink);
+      border-bottom: 1px solid var(--line);
+      padding: 9px 0 8px 0;
+    }
+
+    .fig-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 6px;
+      gap: 12px;
+    }
+
+    .fig-tag {
+      font-size: 7.4pt;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .fig-title {
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--ink);
+      flex: 1;
+    }
+
+    .figure-plate img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 88mm;
+      object-fit: contain;
+      margin: 0 auto;
+    }
+
+    .figure-plate.tall img {
+      max-height: 75mm;
+    }
+
+    .figure-plate.compact img {
+      max-height: 76mm;
+    }
+
+    .fig-caption {
+      margin-top: 5px;
+      font-size: 8pt;
+      color: var(--ink-muted);
+      line-height: 1.35;
+    }
+
+    /* Callout quote */
+    .editorial-callout {
+      background: var(--paper);
+      border-left: 3.5px solid var(--accent);
+      padding: 9px 13px;
+      margin: 8px 0 10px 0;
+      font-size: 9pt;
+      line-height: 1.46;
+      color: var(--ink);
+    }
+
+    .editorial-callout strong {
+      color: var(--ink);
+    }
+
+    /* Booktabs editorial table */
+    table.booktabs {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 10px 0;
+      font-size: 8.3pt;
+    }
+
+    table.booktabs thead th {
+      text-align: right;
+      padding: 7px 6px;
+      border-top: 2px solid var(--ink);
+      border-bottom: 1.2px solid var(--ink);
+      font-weight: 700;
+      color: var(--ink);
+      background: var(--paper);
+      font-size: 7.8pt;
+    }
+
+    table.booktabs thead th:first-child {
+      text-align: left;
+      padding-left: 8px;
+    }
+
+    table.booktabs tbody td {
+      text-align: right;
+      padding: 6px 5px;
+      border-bottom: 1px solid var(--line);
+      color: #292725;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    table.booktabs tbody td:first-child {
+      text-align: left;
+      padding-left: 8px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    table.booktabs tbody tr:last-child td {
+      border-bottom: 2px solid var(--ink);
+    }
+
+    td.hot {
+      background: var(--accent-soft);
+      color: var(--accent) !important;
+      font-weight: 700;
+    }
+
+    /* Conclusions numbered cards */
+    .conclusions {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 11px;
+      margin: 10px 0 14px 0;
+    }
+
+    .concl-card {
+      background: var(--paper);
+      border-top: 2.5px solid var(--ink);
+      padding: 11px 12px;
+    }
+
+    .concl-num {
+      font-size: 15pt;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .concl-title {
+      font-size: 9.4pt;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 5px;
+      line-height: 1.25;
+    }
+
+    .concl-card p {
+      font-size: 8.4pt;
+      line-height: 1.44;
+      color: var(--ink-muted);
+      margin-bottom: 0;
+    }
+
+    /* Dark closing repo banner */
+    .repo-banner {
+      background: var(--ink);
+      color: var(--paper);
+      padding: 14px 16px;
+      border-radius: 3px;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 14px;
+      align-items: center;
+      margin-top: 4px;
+    }
+
+    .repo-kicker {
+      font-size: 7.4pt;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #F59E0B;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .repo-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 12pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 4px;
+    }
+
+    .repo-desc {
+      font-size: 8.3pt;
+      color: rgba(245, 242, 235, 0.82);
+      line-height: 1.4;
+      margin-bottom: 0;
+    }
+
+    .repo-links {
+      border-left: 1px solid rgba(245, 242, 235, 0.2);
+      padding-left: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 7.8pt;
+    }
+
+    .repo-links a {
+      color: #FCD34D;
       text-decoration: none;
+      font-weight: 600;
+    }
+
+    .repo-links span {
+      color: rgba(245, 242, 235, 0.65);
     }
   </style>
 </head>
 <body>
 
-  <div class="cover-banner">
-    <div class="cover-kicker">Informe Estadístico | Limpieza y análisis de datos con Python</div>
-    <div class="cover-title">Por qué seguimos jugando o abandonamos un videojuego</div>
-    <div class="cover-sub">
-      Depuración de datos en Python y análisis de una encuesta real respondida por 558 personas en Esperanza, Santa Fe y alrededores.
+  <!-- =========================================================
+       PÁGINA 1: PORTADA EDITORIAL, MUESTRA Y LIMPIEZA EN PYTHON
+  ========================================================= -->
+  <section class="page">
+    <header class="masthead">
+      <div class="masthead-top mono">
+        <span>INFORME DE ANÁLISIS DE DATOS · PYTHON &amp; ESTADÍSTICA</span>
+        <span class="right">ESPERANZA, SANTA FE · 2025</span>
+      </div>
+      <h1 class="report-title serif">Por qué seguimos jugando <em>o abandonamos</em> un videojuego</h1>
+      <p class="report-deck">
+        Depuración reproducible en Python y análisis estadístico de una encuesta real respondida por 558 jugadores de Esperanza y la región.
+      </p>
+      <div class="byline">
+        <span><strong>Análisis y desarrollo:</strong> Exequiel Rios</span>
+        <span><strong>Origen:</strong> Relevamiento de Estadística · ITEC El Molino</span>
+        <span><strong>Stack:</strong> Python · Pandas · Matplotlib · Seaborn · OpenPyXL · Unittest</span>
+      </div>
+    </header>
+
+    <div class="kpi-strip">
+      <div class="kpi-cell">
+        <div class="kpi-num serif">558</div>
+        <div class="kpi-desc">Respuestas reales recolectadas mediante encuesta digital</div>
+      </div>
+      <div class="kpi-cell">
+        <div class="kpi-num serif accent">170</div>
+        <div class="kpi-desc">Filas con columnas corridas recuperadas en Python</div>
+      </div>
+      <div class="kpi-cell">
+        <div class="kpi-num serif teal">51,6%</div>
+        <div class="kpi-desc">Sigue jugando por competitividad o por amigos</div>
+      </div>
+      <div class="kpi-cell">
+        <div class="kpi-num serif accent">54,1%</div>
+        <div class="kpi-desc">Abandona por juego repetitivo o fallas técnicas</div>
+      </div>
     </div>
-    <div class="cover-meta">
-      <span><strong>Autores:</strong> Exequiel Rios y Germán Domingues</span>
-      <span><strong>Institución:</strong> ITEC El Molino (Estadística, 2025)</span>
-      <span><strong>Herramientas:</strong> Python, Pandas, Matplotlib, Seaborn, OpenPyXL y Unittest</span>
+
+    <div class="sec-head">
+      <span class="sec-num mono">01</span>
+      <h2>Alcance del estudio y perfil de la muestra</h2>
     </div>
-  </div>
 
-  <div class="kpi-grid">
-    <div class="kpi-card">
-      <div class="kpi-val">558</div>
-      <div class="kpi-label">Respuestas reales recolectadas en la encuesta</div>
+    <div class="two-col">
+      <div>
+        <p>
+          El objetivo del relevamiento fue entender los hábitos de videojuegos en jóvenes y adultos de Esperanza y localidades cercanas, respondiendo dos preguntas concretas: <strong>qué motiva a continuar jugando un título</strong> y <strong>qué factores empujan al abandono</strong>.
+        </p>
+        <p>
+          Los datos se reunieron en 2025 mediante un formulario de Google Forms compartido de forma abierta. A partir de la planilla exportada en Excel, trasladé el procesamiento completo a scripts de Python para auditar errores de carga, validar cada conteo con pruebas unitarias y generar todos los gráficos de forma automática y reproducible.
+        </p>
+        <p style="margin-bottom: 0;">
+          El estudio es descriptivo y exploratorio, con muestreo no probabilístico por conveniencia, cruzando motivos de retención y abandono según plataforma, edad y género.
+        </p>
+      </div>
+
+      <aside class="aside-box">
+        <div class="aside-title mono">Composición de la muestra (558)</div>
+        <ul class="aside-list">
+          <li><strong>Edades principales:</strong> 21 a 25 años (37,5%) y 16 a 20 años (28,5%), concentrando dos tercios del total.</li>
+          <li><strong>Otros rangos:</strong> 26 a 30 años (15,1%), más de 30 años (10,0%), 11 a 15 años (6,1%) y 10 años o menos (2,9%).</li>
+          <li><strong>Género:</strong> Masculino (386; 69,2%), Femenino (134; 24,0%) y Prefiero no decirlo (38; 6,8%).</li>
+        </ul>
+      </aside>
     </div>
-    <div class="kpi-card amber">
-      <div class="kpi-val">170</div>
-      <div class="kpi-label">Filas con columnas corridas recuperadas en Python</div>
+
+    <div class="sec-head" style="margin-top: 14px;">
+      <span class="sec-num mono">02</span>
+      <h2>Auditoría y limpieza de datos en Python</h2>
     </div>
-    <div class="kpi-card green">
-      <div class="kpi-val">51,6%</div>
-      <div class="kpi-label">Sigue jugando por competitividad o por amigos</div>
+
+    <p>
+      Antes de calcular métricas o graficar, inspeccioné las 558 filas y 10 columnas del archivo original (<span class="mono" style="font-size: 8.5pt;">Encuestas_tp_2025.final.xlsx</span>) mediante <span class="mono" style="font-size: 8.5pt;">src/clean_data.py</span>. Esa revisión inicial detectó dos problemas reales que alteraban las conclusiones si se trabajaba sobre la planilla sin depurar:
+    </p>
+
+    <div class="findings-grid">
+      <div class="finding-card">
+        <div class="finding-kicker mono">Hallazgo A · Normalización de texto</div>
+        <div class="finding-title">90 registros partidos por mayúsculas</div>
+        <p>
+          Había 45 respuestas en frecuencia (<span class="mono" style="font-size: 8pt;">diariamente</span> vs. <span class="mono" style="font-size: 8pt;">Diariamente</span>) y 45 en modo de juego (<span class="mono" style="font-size: 8pt;">multiplayer</span> vs. <span class="mono" style="font-size: 8pt;">Multiplayer</span>) contadas por separado. Sin limpiar parecía ganar "Varias veces a la semana" (152); al unificar el texto, <strong>"Diariamente" pasa al primer lugar con 168 respuestas (30,1%)</strong> frente a 161 (28,9%).
+        </p>
+      </div>
+
+      <div class="finding-card highlight">
+        <div class="finding-kicker mono">Hallazgo B · Integridad estructural</div>
+        <div class="finding-title">170 filas con columnas corridas (30,47%)</div>
+        <p>
+          Al combinar dos versiones del formulario (una con una pregunta extra sobre dedicación de tiempo), 170 registros quedaron desplazados una columna a la derecha: los motivos de continuidad habían caído en la columna de abandono. El script separa esa pregunta en <span class="mono" style="font-size: 8pt;">dedicacion_tiempo</span>, <strong>recupera los 558 motivos de continuidad reales</strong> y deja <strong>388 respuestas válidas y limpias</strong> para analizar abandono.
+        </p>
+      </div>
     </div>
-    <div class="kpi-card red">
-      <div class="kpi-val">54,1%</div>
-      <div class="kpi-label">Abandona por juego repetitivo o fallas técnicas</div>
+
+    <footer class="running-foot mono">
+      <span>EXEQUIEL RIOS · ANÁLISIS DE DATOS EN PYTHON</span>
+      <span>PÁG. 01 / 05</span>
+    </footer>
+  </section>
+
+  <!-- =========================================================
+       PÁGINA 2: IMPACTO DE LA LIMPIEZA + HÁBITOS DE JUEGO
+  ========================================================= -->
+  <section class="page">
+    <div class="running-head mono">
+      <span>POR QUÉ SEGUIMOS JUGANDO O ABANDONAMOS UN VIDEOJUEGO</span>
+      <span>DEPURACIÓN Y HÁBITOS</span>
     </div>
-  </div>
 
-  <h2>1. De qué trata el estudio y cómo se armó la muestra</h2>
-  <p>
-    La idea de este trabajo fue analizar los hábitos de videojuegos en jóvenes y adultos de Esperanza y la zona, poniendo el foco en dos preguntas concretas: qué hace que una persona siga jugando un título y qué la lleva a dejarlo.
-  </p>
-  <p>
-    El relevamiento se hizo en 2025 en la materia Estadística de la Tecnicatura Superior en Desarrollo de Software (ITEC El Molino) mediante un formulario digital de Google Forms compartido de forma voluntaria. A partir de la planilla exportada en Excel, pasé todo el análisis a scripts de Python para corregir problemas de carga, verificar cada conteo con pruebas unitarias y generar los gráficos de manera reproducible.
-  </p>
-  <ul>
-    <li><strong>Tipo de relevamiento:</strong> estudio descriptivo y exploratorio con muestreo no probabilístico por conveniencia.</li>
-    <li><strong>Quiénes respondieron:</strong> 558 personas en total. Los grupos con más participación fueron los de <strong>21 a 25 años (37,5%)</strong> y <strong>16 a 20 años (28,5%)</strong>, seguidos por 26 a 30 años (15,1%), más de 30 años (10,0%), 11 a 15 años (6,1%) y 10 años o menos (2,9%). En cuanto al género: Masculino (386; 69,2%), Femenino (134; 24,0%) y Prefiero no decirlo (38; 6,8%).</li>
-    <li><strong>Qué buscamos responder:</strong> cuáles son los motivos principales de continuidad y abandono, y si cambian según la edad, el género o la plataforma en la que juegan.</li>
-  </ul>
+    <figure class="figure-plate">
+      <div class="fig-meta">
+        <span class="fig-tag mono">FIGURA 01</span>
+        <span class="fig-title">Impacto de la limpieza automática en Python sobre los conteos originales</span>
+      </div>
+      <img src="../outputs/charts/02_impacto_limpieza.png" alt="Impacto de la depuración en Python" />
+      <figcaption class="fig-caption">
+        Izquierda: cambio en el ranking de frecuencia de juego al unificar diferencias de escritura. Derecha: recuperación de los 558 casos de continuidad y aislamiento de las 388 respuestas válidas de abandono.
+      </figcaption>
+    </figure>
 
-  <h2>2. Limpieza de datos en Python</h2>
-  <p>
-    Antes de graficar, revisé las 558 filas y 10 columnas del archivo original (<code>Encuestas_tp_2025.final.xlsx</code>) con el script <code>src/clean_data.py</code>. Ahí saltaron dos errores reales propios de juntar respuestas de formularios:
-  </p>
-  <ul>
-    <li><strong>Diferencias de mayúsculas y minúsculas (90 registros):</strong> había 45 respuestas en frecuencia (<code>diariamente</code> y <code>Diariamente</code>, entre otras) y 45 en modo de juego (<code>multiplayer</code> y <code>singleplayer</code>) divididas por la escritura. Sin unificar, parecía ganar "Varias veces a la semana" (152 casos); una vez limpio, <strong>"Diariamente" queda primero con 168 respuestas (30,1%)</strong> frente a 161 (28,9%).</li>
-    <li><strong>170 filas con columnas corridas (30,47%):</strong> al unificar respuestas de dos versiones del formulario (una con una pregunta extra sobre dedicación de tiempo), 170 registros quedaron corridos una columna hacia la derecha. Así, en la columna de continuidad aparecían respuestas de tiempo y en la de abandono estaban en realidad los motivos de continuidad. El script separa la pregunta de tiempo en una columna nueva (<code>dedicacion_tiempo</code>), <strong>recupera los 558 motivos de continuidad reales</strong> y deja vacío el campo de abandono en esas 170 filas para no contaminar los resultados. Quedan así <strong>388 respuestas válidas</strong> para analizar el abandono.</li>
-  </ul>
+    <div class="sec-head">
+      <span class="sec-num mono">03</span>
+      <h2>Plataformas, frecuencia y modo de juego</h2>
+    </div>
 
-  <div class="figure-box">
-    <img src="../outputs/charts/02_impacto_limpieza.png" alt="Comparación antes y después de limpiar" />
-    <div class="figure-caption"><strong>Figura 1.</strong> Cambios en los datos antes y después de correr la limpieza en Python.</div>
-  </div>
+    <p>
+      Sobre las 558 personas encuestadas, la <strong>PC</strong> encabeza las preferencias con <strong>248 respuestas (44,4%)</strong>, seguida por <strong>Consola</strong> con <strong>174 (31,2%)</strong> y <strong>Móvil</strong> con <strong>132 (23,7%)</strong>. Apenas 4 personas indicaron "Todas" (3) o "Ninguno" (1). En cuanto al modo preferido, una vez normalizadas las mayúsculas, <strong>Multiplayer domina con 361 respuestas (64,7%)</strong> frente a <strong>Singleplayer con 197 (35,3%)</strong>.
+    </p>
+    <p>
+      La intensidad de uso también es alta: el <strong>59,0% juega todos los días (168; 30,1%) o varias veces a la semana (161; 28,9%)</strong>. En dedicación diaria, el 40,1% juega entre 2 y 3 horas por día (224 personas) y el 29,4% dedica 4 horas o más (164 personas).
+    </p>
 
-  <h2>3. Plataformas, frecuencia y modo de juego</h2>
-  <p>
-    Entre las 558 personas encuestadas, la <strong>PC</strong> es la plataforma más elegida con <strong>248 casos (44,4%)</strong>, seguida por <strong>Consola</strong> con <strong>174 (31,2%)</strong> y <strong>Móvil</strong> con <strong>132 (23,7%)</strong>. Solo 4 personas eligieron "Todas" (3) o "Ninguno" (1). En cuanto al modo de juego, ya unificadas las mayúsculas, <strong>Multiplayer lidera con 361 respuestas (64,7%)</strong> frente a <strong>Singleplayer con 197 (35,3%)</strong>.
-  </p>
-  <p>
-    Si miramos la frecuencia, el <strong>59,0% juega todos los días (168; 30,1%) o varias veces a la semana (161; 28,9%)</strong>. Además, el 40,1% juega entre 2 y 3 horas por día (224 personas) y el 29,4% dedica 4 horas o más por día (164 personas).
-  </p>
+    <figure class="figure-plate">
+      <div class="fig-meta">
+        <span class="fig-tag mono">FIGURA 02</span>
+        <span class="fig-title">Distribución por plataforma principal y preferencia de modo de juego</span>
+      </div>
+      <img src="../outputs/charts/01_plataformas_y_modo.png" alt="Plataformas y modo de juego" />
+      <figcaption class="fig-caption">
+        Totales sobre las 558 respuestas depuradas. Casi dos tercios de la muestra priorizan experiencias multijugador.
+      </figcaption>
+    </figure>
 
-  <div class="figure-box">
-    <img src="../outputs/charts/01_plataformas_y_modo.png" alt="Plataformas y modo de juego" />
-    <div class="figure-caption"><strong>Figura 2.</strong> Plataforma principal y modo preferido sobre las 558 respuestas.</div>
-  </div>
+    <footer class="running-foot mono">
+      <span>GITHUB.COM/EXE-RIOS/GAMING-RETENTION-ANALYSIS</span>
+      <span>PÁG. 02 / 05</span>
+    </footer>
+  </section>
 
-  <h2>4. Qué hace que sigan jugando y qué hace que abandonen</h2>
-  <p>
-    Con las 558 respuestas de continuidad completas y depuradas, se ve que el costado competitivo y social domina: <strong>Competitividad (163; 29,2%)</strong> y <strong>Jugar con amigos (125; 22,4%)</strong> explican juntos el <strong>51,6%</strong>. Más atrás vienen <strong>Historia (87; 15,6%)</strong>, <strong>Gráficos y estética (85; 15,2%)</strong>, Comunidad (40; 7,2%), Actualización y contenido nuevo (36; 6,5%) y Personalización (22; 3,9%).
-  </p>
+  <!-- =========================================================
+       PÁGINA 3: CONTINUIDAD VS ABANDONO
+  ========================================================= -->
+  <section class="page">
+    <div class="running-head mono">
+      <span>POR QUÉ SEGUIMOS JUGANDO O ABANDONAMOS UN VIDEOJUEGO</span>
+      <span>RETENCIÓN Y ABANDONO</span>
+    </div>
 
-  <div class="figure-box">
-    <img src="../outputs/charts/03_motivos_continuidad.png" alt="Motivos para seguir jugando" />
-    <div class="figure-caption"><strong>Figura 3.</strong> Motivos principales para continuar jugando un videojuego (558 respuestas).</div>
-  </div>
+    <div class="sec-head" style="margin-top: 0;">
+      <span class="sec-num mono">04</span>
+      <h2>Factores de continuidad y motivos de abandono</h2>
+    </div>
 
-  <p>
-    En los motivos de abandono, sobre las <strong>388 respuestas válidas</strong>, más de la mitad (<strong>54,1%</strong>) se concentra en dos factores directos del juego: que se vuelva <strong>repetitivo y aburrido (122; 31,4%)</strong> y los <strong>problemas técnicos como bugs o lag (88; 22,7%)</strong>. Luego aparecen el <strong>cambio de intereses (80; 20,6%)</strong>, la <strong>falta de actualización (45; 11,6%)</strong>, la toxicidad en la comunidad (29; 7,5%) y la dificultad excesiva (24; 6,2%).
-  </p>
+    <p>
+      Con los 558 motivos de continuidad recuperados y limpios, queda clara la primacía del factor competitivo y social: <strong>Competitividad (163; 29,2%)</strong> y <strong>Jugar con amigos (125; 22,4%)</strong> explican juntos el <strong>51,6%</strong> de la retención. Más atrás se ubican Historia (87; 15,6%), Gráficos y estética (85; 15,2%), Comunidad (40; 7,2%), Actualización y contenido nuevo (36; 6,5%) y Personalización (22; 3,9%).
+    </p>
 
-  <div class="figure-box">
-    <img src="../outputs/charts/04_motivos_abandono.png" alt="Motivos de abandono" />
-    <div class="figure-caption"><strong>Figura 4.</strong> Motivos principales para dejar un videojuego (388 respuestas válidas).</div>
-  </div>
+    <figure class="figure-plate tall">
+      <div class="fig-meta">
+        <span class="fig-tag mono">FIGURA 03</span>
+        <span class="fig-title">Principales motivos declarados para continuar jugando (558 respuestas)</span>
+      </div>
+      <img src="../outputs/charts/03_motivos_continuidad.png" alt="Motivos de continuidad" />
+      <figcaption class="fig-caption">
+        La combinación de competencia y vínculo con amigos concentra más de la mitad de las respuestas totales.
+      </figcaption>
+    </figure>
 
-  <div class="page-break"></div>
-  <h2>5. Cruces por plataforma, género y edad</h2>
+    <div class="editorial-callout">
+      <strong>La otra cara de la moneda:</strong> sobre las <strong>388 respuestas válidas de abandono</strong>, más de la mitad (<strong>54,1%</strong>) se explica por fallas directas del producto: que el juego se vuelva <strong>repetitivo y aburrido (122; 31,4%)</strong> o presente <strong>problemas técnicos como bugs y lag (88; 22,7%)</strong>. Luego siguen el cambio de intereses (80; 20,6%), la falta de actualización (45; 11,6%), la toxicidad en la comunidad (29; 7,5%) y la dificultad excesiva (24; 6,2%).
+    </div>
 
-  <h3>5.1 Según la plataforma</h3>
-  <p>
-    Comparando los porcentajes dentro de cada grupo, en <strong>Consola</strong> sobresale la <strong>competitividad (37,4%)</strong>, en <strong>PC</strong> se reparten parejo la competitividad (29,0%) y jugar con amigos (26,6%), y en <strong>Móvil</strong> ganan mucho terreno los <strong>gráficos y estética (20,5%)</strong> junto con las actualizaciones (12,9%).
-  </p>
+    <figure class="figure-plate tall">
+      <div class="fig-meta">
+        <span class="fig-tag mono">FIGURA 04</span>
+        <span class="fig-title">Principales motivos para abandonar un videojuego (388 respuestas válidas)</span>
+      </div>
+      <img src="../outputs/charts/04_motivos_abandono.png" alt="Motivos de abandono" />
+      <figcaption class="fig-caption">
+        Se excluyeron las 170 filas con desplazamiento de columna para evitar mezclar respuestas de continuidad en este conteo.
+      </figcaption>
+    </figure>
 
-  <div class="figure-box">
-    <img src="../outputs/charts/05_continuidad_por_plataforma.png" alt="Continuidad por plataforma" />
-    <div class="figure-caption"><strong>Figura 5.</strong> Porcentaje de motivos para seguir jugando dentro de cada plataforma (PC: 248, Consola: 174, Móvil: 132).</div>
-  </div>
+    <footer class="running-foot mono">
+      <span>GITHUB.COM/EXE-RIOS/GAMING-RETENTION-ANALYSIS</span>
+      <span>PÁG. 03 / 05</span>
+    </footer>
+  </section>
 
-  <table>
-    <thead>
-      <tr>
-        <th>Abandono por plataforma (386 casos)</th>
-        <th class="num">Repetitivo</th>
-        <th class="num">Prob. técnicos</th>
-        <th class="num">Cambio interés</th>
-        <th class="num">Sin actualiz.</th>
-        <th class="num">Toxicidad</th>
-        <th class="num">Dificultad</th>
-        <th class="num">Total</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>PC</strong></td>
-        <td class="num">58 (33,5%)</td>
-        <td class="num">30 (17,3%)</td>
-        <td class="num">45 (26,0%)</td>
-        <td class="num">19 (11,0%)</td>
-        <td class="num">14 (8,1%)</td>
-        <td class="num">7 (4,0%)</td>
-        <td class="num"><strong>173</strong></td>
-      </tr>
-      <tr>
-        <td><strong>Consola</strong></td>
-        <td class="num">27 (21,1%)</td>
-        <td class="num">54 (42,2%)</td>
-        <td class="num">19 (14,8%)</td>
-        <td class="num">14 (10,9%)</td>
-        <td class="num">9 (7,0%)</td>
-        <td class="num">5 (3,9%)</td>
-        <td class="num"><strong>128</strong></td>
-      </tr>
-      <tr>
-        <td><strong>Móvil</strong></td>
-        <td class="num">36 (42,4%)</td>
-        <td class="num">4 (4,7%)</td>
-        <td class="num">15 (17,6%)</td>
-        <td class="num">12 (14,1%)</td>
-        <td class="num">6 (7,1%)</td>
-        <td class="num">12 (14,1%)</td>
-        <td class="num"><strong>85</strong></td>
-      </tr>
-    </tbody>
-  </table>
+  <!-- =========================================================
+       PÁGINA 4: CRUCES POR PLATAFORMA Y GÉNERO
+  ========================================================= -->
+  <section class="page">
+    <div class="running-head mono">
+      <span>POR QUÉ SEGUIMOS JUGANDO O ABANDONAMOS UN VIDEOJUEGO</span>
+      <span>SEGMENTACIÓN</span>
+    </div>
 
-  <div class="callout">
-    <strong>Diferencia clara entre plataformas:</strong> en <strong>Consola</strong> el abandono se dispara por <strong>problemas técnicos (42,2%)</strong>, mientras que en <strong>Móvil</strong> casi nadie deja por fallas técnicas (4,7%) y el problema principal es que el juego se vuelve <strong>repetitivo (42,4%)</strong>.
-  </div>
+    <div class="sec-head" style="margin-top: 0;">
+      <span class="sec-num mono">05</span>
+      <h2>Cruces por plataforma, género y edad</h2>
+    </div>
 
-  <h3>5.2 Según género y rango de edad</h3>
-  <p>
-    Por género también hay matices claros. Entre los varones (386), los motivos principales para seguir son la <strong>competitividad (129; 33,4%)</strong> y <strong>jugar con amigos (90; 23,3%)</strong>. Entre las mujeres (134), lideran <strong>jugar con amigos (31; 23,1%)</strong> y los <strong>gráficos y estética (29; 21,6%)</strong> por encima de la competitividad (26; 19,4%). Al momento de abandonar, en las mujeres pesa sobre todo el <strong>juego repetitivo (37 de 84; 44,0%)</strong>, mientras que en los varones se reparte entre juego repetitivo (84 de 289; 29,1%), problemas técnicos (75; 26,0%) y toxicidad (24 casos frente a 1 en mujeres).
-  </p>
+    <h3>5.1 Diferencias según plataforma</h3>
+    <p>
+      Al normalizar los porcentajes dentro de cada plataforma surgen perfiles de uso bien diferenciados: en <strong>Consola</strong> lidera con claridad la <strong>competitividad (37,4%)</strong>; en <strong>PC</strong> se reparten parejo la competitividad (29,0%) y jugar con amigos (26,6%); y en <strong>Móvil</strong> ganan protagonismo los <strong>gráficos y estética (20,5%)</strong> junto a las actualizaciones de contenido (12,9%).
+    </p>
 
-  <div class="figure-box">
-    <img src="../outputs/charts/06_abandono_por_edad.png" alt="Abandono por rango de edad" />
-    <div class="figure-caption"><strong>Figura 6.</strong> Motivos de abandono según el rango de edad (388 respuestas válidas).</div>
-  </div>
+    <figure class="figure-plate compact">
+      <div class="fig-meta">
+        <span class="fig-tag mono">FIGURA 05</span>
+        <span class="fig-title">Motivos para seguir jugando dentro de cada plataforma (% por grupo)</span>
+      </div>
+      <img src="../outputs/charts/05_continuidad_por_plataforma.png" alt="Continuidad por plataforma" />
+      <figcaption class="fig-caption">
+        Base por plataforma: PC (248), Consola (174) y Móvil (132).
+      </figcaption>
+    </figure>
 
-  <p>
-    En el cruce por edad se destacan dos bloques: entre los <strong>16 y 20 años</strong> el principal motivo de abandono son los <strong>problemas técnicos (54 casos)</strong>, mientras que entre los <strong>21 y 25 años</strong> pesan más el <strong>juego repetitivo (53 casos)</strong> y el <strong>cambio de intereses (36 casos)</strong>.
-  </p>
+    <table class="booktabs">
+      <thead>
+        <tr>
+          <th>Plataforma (386 casos)</th>
+          <th>Repetitivo</th>
+          <th>Prob. técnicos</th>
+          <th>Cambio interés</th>
+          <th>Sin actualiz.</th>
+          <th>Toxicidad</th>
+          <th>Dificultad</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>PC</td>
+          <td>58 (33,5%)</td>
+          <td>30 (17,3%)</td>
+          <td>45 (26,0%)</td>
+          <td>19 (11,0%)</td>
+          <td>14 (8,1%)</td>
+          <td>7 (4,0%)</td>
+          <td><strong>173</strong></td>
+        </tr>
+        <tr>
+          <td>Consola</td>
+          <td>27 (21,1%)</td>
+          <td class="hot">54 (42,2%)</td>
+          <td>19 (14,8%)</td>
+          <td>14 (10,9%)</td>
+          <td>9 (7,0%)</td>
+          <td>5 (3,9%)</td>
+          <td><strong>128</strong></td>
+        </tr>
+        <tr>
+          <td>Móvil</td>
+          <td class="hot">36 (42,4%)</td>
+          <td>4 (4,7%)</td>
+          <td>15 (17,6%)</td>
+          <td>12 (14,1%)</td>
+          <td>6 (7,1%)</td>
+          <td>12 (14,1%)</td>
+          <td><strong>85</strong></td>
+        </tr>
+      </tbody>
+    </table>
 
-  <h2>6. Conclusiones</h2>
-  <ul>
-    <li><strong>Calidad técnica y contenido nuevo:</strong> como el 54,1% de los abandonos se explica por juegos repetitivos o fallas técnicas (bugs y lag), cuidar el rendimiento y renovar contenido es lo que más impacta en retener jugadores, sobre todo en Consola y en el público de 16 a 20 años.</li>
-    <li><strong>El peso de jugar acompañado:</strong> más de la mitad sigue jugando por competir o compartir partidas con amigos, y casi dos tercios prefieren el modo multiplayer. Cuidar la experiencia social y reducir la toxicidad ayuda a sostener la comunidad.</li>
-    <li><strong>Importancia de revisar los datos antes de analizar:</strong> sin el script de limpieza en Python, el 30,5% de la encuesta habría ensuciado las cifras de abandono y habría escondido que el uso diario es la frecuencia más alta.</li>
-  </ul>
+    <div class="editorial-callout">
+      <strong>Contraste marcado entre ecosistemas:</strong> en <strong>Consola</strong> el abandono se dispara por <strong>problemas técnicos (42,2%)</strong>, mientras que en <strong>Móvil</strong> casi nadie abandona por fallas técnicas (4,7%) y el desgaste viene principalmente de la <strong>repetitividad (42,4%)</strong>.
+    </div>
 
-  <div class="callout warn">
-    <strong>Código y datos abiertos:</strong> el Excel anónimo, los scripts de limpieza y gráficos en Python y las pruebas unitarias están disponibles en
-    <a href="https://github.com/exe-rios/gaming-retention-analysis">github.com/exe-rios/gaming-retention-analysis</a>.
-  </div>
+    <h3>5.2 Diferencias según género</h3>
+    <p style="margin-bottom: 0;">
+      Entre los varones (386), lideran la <strong>competitividad (129; 33,4%)</strong> y <strong>jugar con amigos (90; 23,3%)</strong>. Entre las mujeres (134), pasan al frente <strong>jugar con amigos (31; 23,1%)</strong> y <strong>gráficos y estética (29; 21,6%)</strong> por encima de la competitividad (26; 19,4%). Al analizar el abandono, en las mujeres pesa sobre todo el <strong>juego repetitivo (37 de 84; 44,0%)</strong>, mientras que en los varones se reparte entre juego repetitivo (84 de 289; 29,1%), problemas técnicos (75; 26,0%) y toxicidad (24 casos frente a 1 en mujeres).
+    </p>
 
-  <div class="footer-note">
-    <span><strong>Referencia:</strong> Kappes, A. (2025). <em>Estadística descriptiva: Unidad 1</em>. ITEC El Molino.</span>
-    <span><a href="https://www.linkedin.com/in/exequiel-rios/">linkedin.com/in/exequiel-rios</a> | <a href="https://exe-rios.github.io/mi-porfolio/">Portfolio</a></span>
-  </div>
+    <footer class="running-foot mono">
+      <span>GITHUB.COM/EXE-RIOS/GAMING-RETENTION-ANALYSIS</span>
+      <span>PÁG. 04 / 05</span>
+    </footer>
+  </section>
+
+  <!-- =========================================================
+       PÁGINA 5: CRUCE POR EDAD + CONCLUSIONES + CIERRE
+  ========================================================= -->
+  <section class="page">
+    <div class="running-head mono">
+      <span>POR QUÉ SEGUIMOS JUGANDO O ABANDONAMOS UN VIDEOJUEGO</span>
+      <span>EDAD Y CONCLUSIONES</span>
+    </div>
+
+    <h3 style="margin-top: 0;">5.3 Cruce de motivos de abandono según rango de edad</h3>
+
+    <figure class="figure-plate tall">
+      <div class="fig-meta">
+        <span class="fig-tag mono">FIGURA 06</span>
+        <span class="fig-title">Mapa de calor: motivos de abandono por grupo etario (388 respuestas válidas)</span>
+      </div>
+      <img src="../outputs/charts/06_abandono_por_edad.png" alt="Abandono por rango de edad" style="max-height: 92mm;" />
+      <figcaption class="fig-caption">
+        Se distinguen dos focos claros: fallas técnicas en el segmento de 16 a 20 años (54 casos) y desgaste por repetitividad en el de 21 a 25 años (53 casos).
+      </figcaption>
+    </figure>
+
+    <p>
+      Al observar las franjas con mayor volumen de respuestas se ve un cambio de sensibilidad con la edad: entre los <strong>16 y 20 años</strong> el detonante principal del abandono son los <strong>problemas técnicos (54 casos)</strong>, mientras que entre los <strong>21 y 25 años</strong> predominan el <strong>juego repetitivo (53 casos)</strong> y el <strong>cambio de intereses (36 casos)</strong>.
+    </p>
+
+    <div class="sec-head" style="margin-top: 12px;">
+      <span class="sec-num mono">06</span>
+      <h2>Conclusiones principales</h2>
+    </div>
+
+    <div class="conclusions">
+      <div class="concl-card">
+        <div class="concl-num serif">01</div>
+        <div class="concl-title">Estabilidad técnica y renovación</div>
+        <p>
+          El 54,1% de los abandonos se debe a juegos repetitivos o fallas técnicas (bugs y lag). Sostener el rendimiento y sumar contenido nuevo tiene impacto directo en la retención, en especial en Consola y en el segmento de 16 a 20 años.
+        </p>
+      </div>
+
+      <div class="concl-card">
+        <div class="concl-num serif">02</div>
+        <div class="concl-title">El peso del componente social</div>
+        <p>
+          Más de la mitad de los jugadores sigue jugando por competir o compartir partidas con amigos, y el 64,7% prefiere el modo multijugador. Cuidar la experiencia grupal y frenar la toxicidad ayuda a sostener la comunidad.
+        </p>
+      </div>
+
+      <div class="concl-card">
+        <div class="concl-num serif">03</div>
+        <div class="concl-title">Auditar antes de graficar</div>
+        <p>
+          Sin la limpieza automatizada en Python, el 30,5% de los registros habría distorsionado el análisis de abandono y habría ocultado que jugar todos los días es en realidad la frecuencia más alta.
+        </p>
+      </div>
+    </div>
+
+    <div class="repo-banner">
+      <div>
+        <div class="repo-kicker mono">Código, datos y pruebas reproducibles</div>
+        <div class="repo-title">Proyecto completo disponible en GitHub</div>
+        <p class="repo-desc">
+          El archivo Excel anónimo, los scripts de depuración y visualización en Python (<span class="mono" style="font-size: 7.8pt;">clean_data.py</span>, <span class="mono" style="font-size: 7.8pt;">generate_charts.py</span>) y las pruebas unitarias de verificación están publicados de forma abierta.
+        </p>
+      </div>
+      <div class="repo-links mono" style="white-space: nowrap;">
+        <div><span>Repo →</span> <a href="https://github.com/exe-rios/gaming-retention-analysis">exe-rios/gaming-retention-analysis</a></div>
+        <div><span>LinkedIn →</span> <a href="https://www.linkedin.com/in/exequiel-rios/">in/exequiel-rios</a></div>
+        <div><span>Portfolio →</span> <a href="https://exe-rios.github.io/mi-porfolio/">exe-rios.github.io/mi-porfolio</a></div>
+      </div>
+    </div>
+
+    <footer class="running-foot mono">
+      <span>EXEQUIEL RIOS · DESARROLLADOR FULL-STACK &amp; ANÁLISIS DE DATOS</span>
+      <span>PÁG. 05 / 05</span>
+    </footer>
+  </section>
+
 </body>
 </html>

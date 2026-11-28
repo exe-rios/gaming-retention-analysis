@@ -109,5 +109,5 @@ python -m unittest discover -s tests -v
 ## 5. Créditos
 
 - **Herramientas usadas:** Python 3, Pandas, Matplotlib, Seaborn, OpenPyXL y Unittest.
-- **Relevamiento original:** Exequiel Rios y Germán Domingues (Estadística, ITEC El Molino, 2025).
+- **Relevamiento original:** Exequiel Rios (trabajo grupal de Estadística, ITEC El Molino, 2025).
 - **Contacto:** [LinkedIn](https://www.linkedin.com/in/exequiel-rios/) | [Portfolio](https://exe-rios.github.io/mi-porfolio/)
